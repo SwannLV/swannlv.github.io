@@ -731,11 +731,6 @@
       I help CTOs, VP Engineering and founders navigate the shift to <strong>agentic engineering</strong> — and more broadly, any tech problem where hands-on seniority makes the difference. Architecture calls, codebase audits, code reviews, CTO sparring, or a second pair of eyes on a hard decision. You get a written summary within 48h of every session.
     </div>
 
-    <div class="advisory-quote">
-      "Skilled software engineer, especially with web technologies, with a strong leading capacity. Innovative person, Swann continuously improves our projects and makes his whole team grow."
-      <strong>— Nicolas Benhamou <span>· Solutions Architect @ Anthropic</span></strong>
-    </div>
-
     <div class="advisory-cards">
       <div class="advisory-card">
         <div class="advisory-card-title">Discovery call</div>
@@ -754,10 +749,6 @@
       </div>
     </div>
 
-    <div class="advisory-cta">
-      <a class="advisory-cta-primary" href="https://calendly.com/swannlv/advisory" target="_blank" rel="noopener">Book a 30-min discovery call →</a>
-      <div class="advisory-cta-secondary">Or email me directly → <a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></div>
-    </div>
   </div>
 
   <!-- Expertise -->
@@ -1044,11 +1035,11 @@
 <!-- ── Navigation ── -->
 <nav id="cv-nav">
   <a href="index.html" class="cv-nav-link active">Pro</a>
-  <a href="#advisory" class="cv-nav-link">Hire</a>
   <a href="cv-swann-team.html" class="cv-nav-link">Agents</a>
   <a href="cv-swann-terminal.html" class="cv-nav-link">Terminal</a>
   <a href="cv-swann-win98.html" class="cv-nav-link">Win98</a>
   <a href="cv-swann-game.html" class="cv-nav-link">Game</a>
+  <a href="https://cal.eu/swannlv/advisory" target="_blank" rel="noopener" class="cv-nav-hire"><span class="cv-nav-hire-dot"></span>Book a call</a>
   <button class="cv-nav-pdf" onclick="window.print()">PDF</button>
 </nav>
 <style>
@@ -1236,6 +1227,128 @@
     filter: blur(4px);
   }
 
+  /* ══ BOOK A CALL — THE CHAOS BUTTON ══ */
+  @keyframes hire-rainbow-border {
+    0%   { border-color: #ff00ff; box-shadow: 0 0 15px rgba(255,0,255,0.6), 0 0 40px rgba(255,0,255,0.3), 0 0 80px rgba(255,0,255,0.15); }
+    25%  { border-color: #00ffff; box-shadow: 0 0 15px rgba(0,255,255,0.6), 0 0 40px rgba(0,255,255,0.3), 0 0 80px rgba(0,255,255,0.15); }
+    50%  { border-color: #ffd700; box-shadow: 0 0 15px rgba(255,215,0,0.6), 0 0 40px rgba(255,215,0,0.3), 0 0 80px rgba(255,215,0,0.15); }
+    75%  { border-color: #00ff88; box-shadow: 0 0 15px rgba(0,255,136,0.6), 0 0 40px rgba(0,255,136,0.3), 0 0 80px rgba(0,255,136,0.15); }
+    100% { border-color: #ff00ff; box-shadow: 0 0 15px rgba(255,0,255,0.6), 0 0 40px rgba(255,0,255,0.3), 0 0 80px rgba(255,0,255,0.15); }
+  }
+
+  @keyframes hire-bg-shift {
+    0%, 100% { background-position: 0% 50%; }
+    50%      { background-position: 100% 50%; }
+  }
+
+  @keyframes hire-text-pulse {
+    0%, 100% {
+      text-shadow:
+        0 0 8px rgba(255,255,255,0.8),
+        0 0 20px rgba(255,0,255,0.6),
+        0 0 40px rgba(0,255,255,0.4);
+    }
+    50% {
+      text-shadow:
+        0 0 12px rgba(255,255,255,1),
+        0 0 30px rgba(255,215,0,0.8),
+        0 0 60px rgba(0,255,255,0.5);
+    }
+  }
+
+  @keyframes hire-float {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-2px); }
+  }
+
+  @keyframes hire-dot-blink {
+    0%, 60%, 100% { opacity: 1; box-shadow: 0 0 8px #00ff88, 0 0 16px #00ff88; }
+    80%           { opacity: 0.3; box-shadow: 0 0 4px #00ff88; }
+  }
+
+  .cv-nav-hire {
+    background: linear-gradient(135deg,
+      rgba(255,0,255,0.35) 0%,
+      rgba(0,255,255,0.25) 33%,
+      rgba(255,215,0,0.3) 66%,
+      rgba(255,0,255,0.35) 100%);
+    background-size: 300% 300%;
+    border: 2px solid #ff00ff;
+    color: #fff;
+    height: 50px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-family: 'Press Start 2P', monospace;
+    font-size: 11px;
+    padding: 0 20px;
+    flex-shrink: 0;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+    animation:
+      hire-rainbow-border 3s linear infinite,
+      hire-bg-shift 4s ease-in-out infinite,
+      hire-text-pulse 2s ease-in-out infinite,
+      hire-float 3.5s ease-in-out infinite;
+    position: relative;
+    z-index: 2;
+    overflow: hidden;
+    letter-spacing: 2px;
+  }
+
+  .cv-nav-hire-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #00ff88;
+    display: inline-block;
+    flex-shrink: 0;
+    animation: hire-dot-blink 1.5s ease-in-out infinite;
+  }
+
+  .cv-nav-hire::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 12px;
+    padding: 2px;
+    background: linear-gradient(90deg, #ff00ff, #00ffff, #ffd700, #00ff88, #ff00ff);
+    background-size: 200% 100%;
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+            mask-composite: exclude;
+    animation: hire-bg-shift 2s linear infinite;
+    pointer-events: none;
+    opacity: 0.9;
+  }
+
+  .cv-nav-hire::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 50px;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.45), transparent);
+    transform: skewX(-20deg);
+    left: -80px;
+    animation: nav-shine 3s ease-in-out infinite;
+    pointer-events: none;
+  }
+
+  .cv-nav-hire:hover {
+    transform: translateY(-5px) scale(1.12) rotate(-1deg);
+    filter: brightness(1.25) saturate(1.4);
+  }
+
+  .cv-nav-hire:active {
+    transform: translateY(0) scale(0.95);
+    filter: brightness(0.9);
+    transition: all 0.05s ease;
+  }
+
   /* ══ PDF — THE GOLDEN BUTTON ══ */
   .cv-nav-pdf {
     background: linear-gradient(180deg, rgba(255,215,0,0.35), rgba(255,150,0,0.15));
@@ -1248,7 +1361,6 @@
     font-size: 11px;
     padding: 0 22px;
     flex-shrink: 0;
-    margin-left: auto;
     transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
     text-shadow: 0 0 10px rgba(255,215,0,0.6), 0 0 30px rgba(255,215,0,0.3);
     animation: pdf-beacon 3s ease-in-out infinite;
