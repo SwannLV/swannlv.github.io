@@ -3,7 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5">
-<title>CV — Swann Le Vigouroux</title>
+<meta name="description" content="Swann Le Vigouroux — Independent tech advisory and agentic engineering. Ex-CTO with 17 years of hands-on experience helping teams navigate AI orchestration, software architecture, and technical decisions.">
+<meta property="og:title" content="Swann Le Vigouroux — Agentic Engineer & Tech Advisor">
+<meta property="og:description" content="Agentic Engineer / Ex-CTO. Independent advisory for teams navigating AI orchestration and tech decisions. Available for discovery calls.">
+<title>Swann Le Vigouroux — Agentic Engineer · Ex-CTO · Tech Advisor</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
   @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
@@ -398,6 +401,190 @@
     color: #c0392b;
   }
 
+  /* ── Advisory section ── */
+  .advisory {
+    scroll-margin-top: 100px;
+    margin: 14px 0 18px;
+    padding: 16px 18px;
+    background: linear-gradient(135deg, #fdf6f5 0%, #fef9f8 100%);
+    border: 1px solid #f0d4d0;
+    border-radius: 8px;
+    position: relative;
+  }
+
+  .advisory-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 4px;
+  }
+
+  .advisory-title {
+    font-size: 14pt;
+    font-weight: 900;
+    color: #1a1a1a;
+    letter-spacing: -0.3px;
+  }
+
+  .advisory-badge {
+    font-size: 7pt;
+    font-weight: 700;
+    color: #c0392b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    background: #fff;
+    padding: 3px 8px;
+    border-radius: 3px;
+    border: 1px solid #f0d4d0;
+    white-space: nowrap;
+  }
+
+  .advisory-sub {
+    font-size: 9pt;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+  }
+
+  .advisory-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 10px 0;
+  }
+
+  .advisory-trust span {
+    font-size: 7.5pt;
+    font-weight: 600;
+    color: #555;
+    background: #fff;
+    padding: 4px 9px;
+    border-radius: 3px;
+    border: 1px solid #e8dcd9;
+  }
+
+  .advisory-trust span strong { color: #c0392b; }
+
+  .advisory-pitch {
+    font-size: 9pt;
+    line-height: 1.55;
+    color: #333;
+    margin: 10px 0;
+  }
+
+  .advisory-quote {
+    margin: 12px 0;
+    padding: 8px 12px;
+    background: #fff;
+    border-left: 3px solid #c0392b;
+    border-radius: 0 4px 4px 0;
+    font-size: 8.5pt;
+    line-height: 1.5;
+    color: #555;
+    font-style: italic;
+  }
+
+  .advisory-quote strong {
+    display: block;
+    margin-top: 4px;
+    color: #c0392b;
+    font-style: normal;
+    font-weight: 700;
+  }
+
+  .advisory-quote strong span {
+    color: #888;
+    font-weight: 400;
+    font-size: 8pt;
+  }
+
+  .advisory-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 8px;
+    margin: 12px 0;
+  }
+
+  .advisory-card {
+    background: #fff;
+    border: 1px solid #f0d4d0;
+    border-radius: 6px;
+    padding: 10px 12px;
+    transition: all 0.2s;
+  }
+
+  .advisory-card:hover {
+    border-color: #c0392b;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(192,57,43,0.08);
+  }
+
+  .advisory-card-title {
+    font-size: 9.5pt;
+    font-weight: 800;
+    color: #1a1a1a;
+    margin-bottom: 2px;
+  }
+
+  .advisory-card-meta {
+    font-size: 7.5pt;
+    color: #c0392b;
+    font-weight: 700;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .advisory-card-desc {
+    font-size: 8pt;
+    color: #555;
+    line-height: 1.45;
+  }
+
+  .advisory-cta {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 14px;
+    flex-wrap: wrap;
+  }
+
+  .advisory-cta-primary {
+    display: inline-block;
+    background: #c0392b;
+    color: #fff;
+    font-size: 9pt;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(192,57,43,0.25);
+  }
+
+  .advisory-cta-primary:hover {
+    background: #a82d20;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(192,57,43,0.35);
+  }
+
+  .advisory-cta-secondary {
+    font-size: 8.5pt;
+    color: #666;
+    text-decoration: none;
+  }
+
+  .advisory-cta-secondary a {
+    color: #c0392b;
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .advisory-cta-secondary a:hover { text-decoration: underline; }
+
+  @media print { .advisory { display: none !important; } }
+
   /* ── Reco cards ── */
   .reco-card {
     background: #fafafa;
@@ -474,6 +661,13 @@
     div[style*="grid-template-columns: 1fr 1fr"] > div {
       margin-bottom: 6px;
     }
+
+    .advisory { padding: 12px 14px; margin: 10px 0 14px; }
+    .advisory-header { flex-direction: column; gap: 4px; align-items: flex-start; }
+    .advisory-title { font-size: 12pt; }
+    .advisory-cards { grid-template-columns: 1fr; gap: 6px; }
+    .advisory-cta { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .advisory-cta-primary { width: 100%; text-align: center; }
   }
 
   @media (max-width: 400px) {
@@ -517,6 +711,53 @@
   <div class="summary">
     <p><strong>Ex-CTO hands-on</strong> (7 years at Comet, team scaled 8→15). Now freelance, I deliver full-scope applications — mobile, web, architecture — by <strong>orchestrating specialized AI agents</strong>, combining <strong>17 years of product engineering</strong> with modern AI workflows.</p>
     <p>Deep understanding of client needs, ability to <strong>turn complex problems into shipped products</strong>. International experience (3y Canada). PSM I certified.</p>
+  </div>
+
+  <!-- Advisory -->
+  <div class="advisory" id="advisory">
+    <div class="advisory-header">
+      <div class="advisory-title">Work with me</div>
+      <div class="advisory-badge">Available · 1-2 days / month</div>
+    </div>
+    <div class="advisory-sub">Independent tech advisory — agentic engineering, architecture, and the hands-on parts in between.</div>
+
+    <div class="advisory-trust">
+      <span><strong>Ex-CTO</strong> Comet · 7 years · team 8→15</span>
+      <span><strong>Shipping now</strong> at Proxiserve · solo scope of 4-5 devs via AI agents</span>
+      <span><strong>17 years</strong> product engineering</span>
+    </div>
+
+    <div class="advisory-pitch">
+      I help CTOs, VP Engineering and founders navigate the shift to <strong>agentic engineering</strong> — and more broadly, any tech problem where hands-on seniority makes the difference. Architecture calls, codebase audits, code reviews, CTO sparring, or a second pair of eyes on a hard decision. You get a written summary within 48h of every session.
+    </div>
+
+    <div class="advisory-quote">
+      "Skilled software engineer, especially with web technologies, with a strong leading capacity. Innovative person, Swann continuously improves our projects and makes his whole team grow."
+      <strong>— Nicolas Benhamou <span>· Solutions Architect @ Anthropic</span></strong>
+    </div>
+
+    <div class="advisory-cards">
+      <div class="advisory-card">
+        <div class="advisory-card-title">Discovery call</div>
+        <div class="advisory-card-meta">30 min · Free</div>
+        <div class="advisory-card-desc">A quick call to understand what you're working on and whether I'm the right fit. Zero commitment — if I can't help, I'll point you elsewhere.</div>
+      </div>
+      <div class="advisory-card">
+        <div class="advisory-card-title">One-shot session</div>
+        <div class="advisory-card-meta">1 day · €1,200</div>
+        <div class="advisory-card-desc">A focused audit or working session: codebase review, architecture deep-dive, team retro, or whiteboard on a hard call. Written summary within 48h.</div>
+      </div>
+      <div class="advisory-card">
+        <div class="advisory-card-title">Ongoing advisory</div>
+        <div class="advisory-card-meta">1-2 days / month · €1,200/day</div>
+        <div class="advisory-card-desc">Recurring sparring partner for CTOs and tech leads with real decisions to make. Month-to-month, no lock-in.</div>
+      </div>
+    </div>
+
+    <div class="advisory-cta">
+      <a class="advisory-cta-primary" href="https://calendly.com/swannlv/advisory" target="_blank" rel="noopener">Book a 30-min discovery call →</a>
+      <div class="advisory-cta-secondary">Or email me directly → <a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></div>
+    </div>
   </div>
 
   <!-- Expertise -->
@@ -803,6 +1044,7 @@
 <!-- ── Navigation ── -->
 <nav id="cv-nav">
   <a href="index.html" class="cv-nav-link active">Pro</a>
+  <a href="#advisory" class="cv-nav-link">Hire</a>
   <a href="cv-swann-team.html" class="cv-nav-link">Agents</a>
   <a href="cv-swann-terminal.html" class="cv-nav-link">Terminal</a>
   <a href="cv-swann-win98.html" class="cv-nav-link">Win98</a>
