@@ -123,7 +123,7 @@ ${job('02/2016 - 10/2018', 'CMA CGM, lead développeur', 'Transport maritime, Ma
 ${job('06/2015 - 07/2016', 'Freelance, développeur web', 'Toronto', ['Application mobile de courses avec calcul de parcours en magasin.', 'Réseau social pour sportifs.'])}
 ${job('10/2012 - 06/2015', 'Union Advertising, lead web puis creative technologist', 'Agence créative, Toronto', ['Lead technique de shoppersdrugmart.ca, portail d’une grande chaîne de pharmacies canadienne, avec 3 développeurs.', 'Installations interactives : WebGL, Three.js, Arduino, laser.'])}
 ${job('10/2009 - 07/2012', 'Anyware Video, ingénieur logiciel', 'Télévision, Marseille', ['Moteur graphique et incrustation vidéo en direct, en C++ et .Net.', 'Installation chez TF1, AB Productions, LCP et Gameone.'])}
-</ol>`, tools: `<p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>`, edu: `<p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>C’est un ingénieur logiciel compétent, surtout sur les technologies web, avec une forte capacité à diriger. C’est quelqu’un d’innovant, qui améliore nos projets en continu et fait grandir toute son équipe.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
+</ol>`, tools: `<p>IA : Claude Code, orchestration multi-agents, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>`, edu: `<p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>C’est un ingénieur logiciel compétent, surtout sur les technologies web, avec une forte capacité à diriger. C’est quelqu’un d’innovant, qui améliore nos projets en continu et fait grandir toute son équipe.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
 <div class="recos">
 ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
 </div>
@@ -138,7 +138,7 @@ ${job('02/2016 - 10/2018', 'CMA CGM, lead developer', 'Shipping, Marseille', ['P
 ${job('06/2015 - 07/2016', 'Freelance web developer', 'Toronto', ['Mobile shopping app with in-store route finding.', 'Social network for athletes.'])}
 ${job('10/2012 - 06/2015', 'Union Advertising, lead web developer then creative technologist', 'Creative agency, Toronto', ['Technical lead of shoppersdrugmart.ca, the portal of a major Canadian pharmacy chain, with 3 developers.', 'Interactive installations: WebGL, Three.js, Arduino, laser.'])}
 ${job('10/2009 - 07/2012', 'Anyware Video, software engineer', 'Television, Marseille', ['Live graphics engine and video overlay in C++ and .Net.', 'On-site deployments at TF1, AB Productions, LCP and Gameone.'])}
-</ol>`, tools: `<p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>`, edu: `<p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>He is a skilled software engineer, especially with web technologies, with a strong leading capacity. As an innovative person, Swann continuously improves our projects and makes his whole team grow.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
+</ol>`, tools: `<p>AI: Claude Code, multi-agent orchestration, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>`, edu: `<p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>He is a skilled software engineer, especially with web technologies, with a strong leading capacity. As an innovative person, Swann continuously improves our projects and makes his whole team grow.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
 <div class="recos">
 ${recos.map(([n, r, q]) => recoItem(q, n, r)).join('\n')}
 </div>` });
@@ -154,7 +154,7 @@ export const cv = {
 <h2>Expérience</h2>
 ${parts_fr(root).exp}
 <h2>Outils</h2>
-<p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>
+<p>IA : Claude Code, orchestration multi-agents, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
 <h2>Formation</h2>
 <p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>
 <div class="screen">
@@ -172,7 +172,7 @@ ${parts_fr(root).recos}
 <h2>Experience</h2>
 ${parts_en(root).exp}
 <h2>Tools</h2>
-<p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>
+<p>AI: Claude Code, multi-agent orchestration, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
 <h2>Education</h2>
 <p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>
 <div class="screen">
