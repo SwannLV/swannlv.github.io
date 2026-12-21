@@ -41,7 +41,7 @@ function page({ lang, path, title, description, body, cls = '', type = 'website'
 <header class="top">
   <a class="name" href="${homeHref}">Swann Le Vigouroux</a>
   <nav aria-label="${t.nav}">
-    <a href="${lang === 'en' ? root + 'en/cv.html' : root + 'cv.html'}">CV</a>
+    <a href="${root}${lang === 'en' ? 'swann-le-vigouroux-en.pdf' : 'swann-le-vigouroux.pdf'}">PDF</a>
     <a href="${other}" hreflang="${lang === 'en' ? 'fr' : 'en'}" lang="${lang === 'en' ? 'fr' : 'en'}">${t.other}</a>
   </nav>
 </header>

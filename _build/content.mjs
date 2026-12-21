@@ -56,12 +56,23 @@ export const home = {
 </section>
 
 <section>
-  <h2>Parcours</h2>
-  <ol class="path">
-    <li><span class="when">2026</span><div><h3>Lead technique, freelance</h3><p>Je travaille tous les jours avec des agents IA.</p></div></li>
-    <li><span class="when">2018 - 2025</span><div><h3>Comet</h3><p>De développeur à CTO, avec une équipe passée de 8 à 15. Mise en relation de freelances et d’entreprises. Créer un portfolio y prenait 78 minutes, c’est passé à 12 avec l’IA.</p></div></li>
-    <li><span class="when">2009 - 2018</span><div><h3>Transport maritime, publicité, télévision</h3><p>CMA CGM, une agence à Toronto, Anyware Video. <a href="${root}cv.html">CV et recommandations</a></p></div></li>
-  </ol>
+  <h2>Expérience</h2>
+  ${parts_fr(root).exp}
+</section>
+
+<section>
+  <h2>Outils</h2>
+  <div class="prose">${parts_fr(root).tools}</div>
+</section>
+
+<section>
+  <h2>Formation</h2>
+  <div class="prose">${parts_fr(root).edu}</div>
+</section>
+
+<section id="recommendations">
+  <h2>Recommandations</h2>
+  <div>${parts_fr(root).recos}</div>
 </section>`,
   },
   en: {
@@ -79,17 +90,56 @@ export const home = {
 </section>
 
 <section>
-  <h2>Background</h2>
-  <ol class="path">
-    <li><span class="when">2026</span><div><h3>Tech lead, freelance</h3><p>I work with AI agents every day.</p></div></li>
-    <li><span class="when">2018 - 2025</span><div><h3>Comet</h3><p>From developer to CTO, with a team that grew from 8 to 15. A marketplace for freelancers and companies. Building a portfolio took 78 minutes, it went down to 12 with AI.</p></div></li>
-    <li><span class="when">2009 - 2018</span><div><h3>Shipping, advertising, television</h3><p>CMA CGM, an agency in Toronto, Anyware Video. <a href="${root}en/cv.html">CV and recommendations</a></p></div></li>
-  </ol>
+  <h2>Experience</h2>
+  ${parts_en(root).exp}
+</section>
+
+<section>
+  <h2>Tools</h2>
+  <div class="prose">${parts_en(root).tools}</div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="prose">${parts_en(root).edu}</div>
+</section>
+
+<section id="recommendations">
+  <h2>Recommendations</h2>
+  <div>${parts_en(root).recos}</div>
 </section>`,
   },
 };
 
 const job = (when, title, where, items) => `<li><span class="when">${when}</span><div><h3>${title}</h3><p class="where">${where}</p>${items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : ''}</div></li>`;
+
+const parts_fr = root => ({ exp: `<ol class="path">
+${job('Depuis 01/2026', 'Freelance, lead technique', 'À distance', ['Développement avec des agents de code, des tests et une relecture humaine avant le merge.'])}
+${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
+${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Équipe passée de 8 à 15 ingénieurs, répartis en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
+${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
+${job('02/2016 - 10/2018', 'CMA CGM, lead développeur', 'Transport maritime, Marseille', ['Projet BOSS : lead de 5 développeurs, arrivée de Vue.js et de Git.', 'Plateforme mondiale de réservation.', 'Moteur C++ de calcul des routes maritimes.'])}
+${job('06/2015 - 07/2016', 'Freelance, développeur web', 'Toronto', ['Application mobile de courses avec calcul de parcours en magasin.', 'Réseau social pour sportifs.'])}
+${job('10/2012 - 06/2015', 'Union Advertising, lead web puis creative technologist', 'Agence créative, Toronto', ['Lead technique de shoppersdrugmart.ca, portail d’une grande chaîne de pharmacies canadienne, avec 3 développeurs.', 'Installations interactives : WebGL, Three.js, Arduino, laser.'])}
+${job('10/2009 - 07/2012', 'Anyware Video, ingénieur logiciel', 'Télévision, Marseille', ['Moteur graphique et incrustation vidéo en direct, en C++ et .Net.', 'Installation chez TF1, AB Productions, LCP et Gameone.'])}
+</ol>`, tools: `<p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>`, edu: `<p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>C’est un ingénieur logiciel compétent, surtout sur les technologies web, avec une forte capacité à diriger. C’est quelqu’un d’innovant, qui améliore nos projets en continu et fait grandir toute son équipe.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
+<div class="recos">
+${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
+</div>
+<p class="small">Traduit de l’anglais. <a href="${root}en/index.html#recommendations">Lire les textes affichés en anglais</a></p>` });
+const parts_en = root => ({ exp: `<ol class="path">
+${job('Since 01/2026', 'Freelance, tech lead', 'Remote', ['Development with coding agents, tests, and human review before merging.'])}
+${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
+${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Team grew from 8 to 15 engineers, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
+${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
+${job('02/2016 - 10/2018', 'CMA CGM, lead developer', 'Shipping, Marseille', ['Project BOSS: lead of 5 developers, introduced Vue.js and Git.', 'Global booking platform.', 'C++ engine that computes shipping routes.'])}
+${job('06/2015 - 07/2016', 'Freelance web developer', 'Toronto', ['Mobile shopping app with in-store route finding.', 'Social network for athletes.'])}
+${job('10/2012 - 06/2015', 'Union Advertising, lead web developer then creative technologist', 'Creative agency, Toronto', ['Technical lead of shoppersdrugmart.ca, the portal of a major Canadian pharmacy chain, with 3 developers.', 'Interactive installations: WebGL, Three.js, Arduino, laser.'])}
+${job('10/2009 - 07/2012', 'Anyware Video, software engineer', 'Television, Marseille', ['Live graphics engine and video overlay in C++ and .Net.', 'On-site deployments at TF1, AB Productions, LCP and Gameone.'])}
+</ol>`, tools: `<p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>`, edu: `<p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>He is a skilled software engineer, especially with web technologies, with a strong leading capacity. As an innovative person, Swann continuously improves our projects and makes his whole team grow.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
+<div class="recos">
+${recos.map(([n, r, q]) => recoItem(q, n, r)).join('\n')}
+</div>` });
 
 export const cv = {
   fr: {
@@ -100,27 +150,14 @@ export const cv = {
 <p class="lede">Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire. Aix-en-Provence et à distance. Français, anglais (3 ans à Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux.pdf">Télécharger en PDF</a></p>
 <h2>Expérience</h2>
-<ol class="path">
-${job('Depuis 01/2026', 'Freelance, lead technique', 'À distance', ['Développement avec des agents de code, des tests et une relecture humaine avant le merge.'])}
-${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
-${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Équipe passée de 8 à 15 ingénieurs, répartis en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
-${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
-${job('02/2016 - 10/2018', 'CMA CGM, lead développeur', 'Transport maritime, Marseille', ['Projet BOSS : lead de 5 développeurs, arrivée de Vue.js et de Git.', 'Plateforme mondiale de réservation.', 'Moteur C++ de calcul des routes maritimes.'])}
-${job('06/2015 - 07/2016', 'Freelance, développeur web', 'Toronto', ['Application mobile de courses avec calcul de parcours en magasin.', 'Réseau social pour sportifs.'])}
-${job('10/2012 - 06/2015', 'Union Advertising, lead web puis creative technologist', 'Agence créative, Toronto', ['Lead technique de shoppersdrugmart.ca, portail d’une grande chaîne de pharmacies canadienne, avec 3 développeurs.', 'Installations interactives : WebGL, Three.js, Arduino, laser.'])}
-${job('10/2009 - 07/2012', 'Anyware Video, ingénieur logiciel', 'Télévision, Marseille', ['Moteur graphique et incrustation vidéo en direct, en C++ et .Net.', 'Installation chez TF1, AB Productions, LCP et Gameone.'])}
-</ol>
+${parts_fr(root).exp}
 <h2>Outils</h2>
 <p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>
 <h2>Formation</h2>
 <p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>
 <div class="screen">
 <h2>Recommandations</h2>
-<figure class="lead"><blockquote><p>C’est un ingénieur logiciel compétent, surtout sur les technologies web, avec une forte capacité à diriger. C’est quelqu’un d’innovant, qui améliore nos projets en continu et fait grandir toute son équipe.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
-<div class="recos">
-${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
-</div>
-<p class="small">Traduit de l’anglais. <a href="${root}en/cv.html#recommendations">Lire les textes affichés en anglais</a></p>
+${parts_fr(root).recos}
 </div>`,
   },
   en: {
@@ -131,26 +168,14 @@ ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
 <p class="lede">Developer, team lead, CTO. 17 years in tech. I like building things. Aix-en-Provence and remote. French, English (3 years in Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/en/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux-en.pdf">Download as PDF</a></p>
 <h2>Experience</h2>
-<ol class="path">
-${job('Since 01/2026', 'Freelance, tech lead', 'Remote', ['Development with coding agents, tests, and human review before merging.'])}
-${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
-${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Team grew from 8 to 15 engineers, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
-${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
-${job('02/2016 - 10/2018', 'CMA CGM, lead developer', 'Shipping, Marseille', ['Project BOSS: lead of 5 developers, introduced Vue.js and Git.', 'Global booking platform.', 'C++ engine that computes shipping routes.'])}
-${job('06/2015 - 07/2016', 'Freelance web developer', 'Toronto', ['Mobile shopping app with in-store route finding.', 'Social network for athletes.'])}
-${job('10/2012 - 06/2015', 'Union Advertising, lead web developer then creative technologist', 'Creative agency, Toronto', ['Technical lead of shoppersdrugmart.ca, the portal of a major Canadian pharmacy chain, with 3 developers.', 'Interactive installations: WebGL, Three.js, Arduino, laser.'])}
-${job('10/2009 - 07/2012', 'Anyware Video, software engineer', 'Television, Marseille', ['Live graphics engine and video overlay in C++ and .Net.', 'On-site deployments at TF1, AB Productions, LCP and Gameone.'])}
-</ol>
+${parts_en(root).exp}
 <h2>Tools</h2>
 <p>TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker, Claude Code.</p>
 <h2>Education</h2>
 <p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>
 <div class="screen">
 <h2 id="recommendations">Recommendations</h2>
-<figure class="lead"><blockquote><p>He is a skilled software engineer, especially with web technologies, with a strong leading capacity. As an innovative person, Swann continuously improves our projects and makes his whole team grow.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
-<div class="recos">
-${recos.map(([n, r, q]) => recoItem(q, n, r)).join('\n')}
-</div>
+${parts_en(root).recos}
 </div>`,
   },
 };
