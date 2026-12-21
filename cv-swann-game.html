@@ -572,17 +572,16 @@
     </div>
   </div>
 
-  <!-- ══ WORLD 6 — PROXISERVE ══ -->
+  <!-- ══ WORLD 6 — freelance ══ -->
   <div class="world" data-sky1="#0a0a0a" data-sky2="#0a1a0a" data-accent="#00a651" data-ground="#0a1a0a">
     <div class="world-card">
       <div class="world-label" style="color:#00a651">WORLD 6 — 2026 🇫🇷 <span style="font-size:7px;background:#00a651;color:#000;padding:2px 6px;border-radius:3px;margin-left:4px">FREELANCE</span></div>
-      <div class="world-company">Proxiserve</div>
+      <div class="world-company">Freelance</div>
       <div class="world-role" style="color:#00a651">Agentic Engineer & Tech Lead</div>
       <div class="world-dates">Jan 2026 → Present · <span class="dur" style="color:#00a651">ongoing</span></div>
-      <div class="world-sub">via ExFabrica — Field Service Management App · Remote</div>
+      <div class="world-sub">Remote</div>
       <ul class="world-bullets">
-        <li><strong>AI-Orchestrated Development:</strong> Delivering a complete field service app (Flutter mobile + Vue.js web + architecture) by orchestrating 9 specialized AI agents — scope equivalent to a 4-5 person team, working 4 days/week.</li>
-        <li><strong>Offline-First Architecture:</strong> Designed robust sync system ensuring field technicians never lose data — the core technical challenge of the project.</li>
+        <li><strong>AI-Orchestrated Development:</strong> Building applications by orchestrating 9 specialized AI agents.</li>
         <li><strong>Human-AI Collaboration:</strong> Coordinating with backend dev and PO, multi-agent review pipeline — every commit signed and validated by a senior human.</li>
       </ul>
       <div class="pills">
@@ -631,7 +630,7 @@ addEventListener('resize',resize);resize();
 
 // Detect which world is in view — sky colors
 const worlds=document.querySelectorAll('.world');
-const worldNames=['hero','anyware','union','lvgx','cmacgm','comet','proxiserve','end'];
+const worldNames=['hero','anyware','union','lvgx','cmacgm','comet','freelance','end'];
 // updateWorld is now called from updateCardPositions with the resolved world index
 function setWorld(idx){
   if(idx>=0 && idx<worlds.length && idx!==currentWorldIdx){
@@ -1301,7 +1300,7 @@ function draw(){
     X.restore();
   }
 
-  if(wi===6||wi===7){ // PROXISERVE + END — matrix, agent nodes
+  if(wi===6||wi===7){ // freelance + END — matrix, agent nodes
     // Matrix rain
     X.font=(sc*10)+'px monospace';X.globalAlpha=0.08;X.fillStyle='#00a651';
     for(let i=0;i<25;i++){
@@ -1495,7 +1494,7 @@ function draw(){
   FX.restore();
 
   // Year counter — synced to .world section scroll positions (not cards, since cards are fixed)
-  const worldYears=[2009,2012,2015,2016,2018,2026]; // anyware, union, lvgx, cmacgm, comet, proxiserve
+  const worldYears=[2009,2012,2015,2016,2018,2026]; // anyware, union, lvgx, cmacgm, comet, freelance
   const worldSections=document.querySelectorAll('.world:not(.hero):not(.end-screen)');
   const vcenter=innerHeight/2;
   // Build array from parent .world positions (these scroll normally)
@@ -1507,7 +1506,7 @@ function draw(){
       sectionPositions.push({top:r.top, bottom:r.bottom, year:worldYears[i]});
     }
   });
-  // For Comet (index 4): long period, interpolate 2018→2025 within section, then 2025→2026 to Proxiserve
+  // For Comet (index 4): long period, interpolate 2018→2025 within section, then 2025→2026 to freelance
   let year=2009;
   if(sectionPositions.length>0){
     // Find which section the viewport center is in
