@@ -2,13 +2,13 @@ const YT = 'https://www.youtube.com/watch?v=6n2mw5JkKuE';
 
 export const ui = {
   fr: {
-    skip: 'Aller au contenu', nav: 'Navigation', work: 'Vidéo', other: 'English', pdf: 'CV en PDF',
+    skip: 'Aller au contenu', nav: 'Navigation', other: 'English', pdf: 'CV en PDF',
     play: 'Versions ludiques', otherNotes: 'Autres notes',
     origin: 'Texte d’abord publié sur <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>, repris ici sans changement.',
     excerpt: 'Extrait d’un texte publié sur <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>.',
   },
   en: {
-    skip: 'Skip to content', nav: 'Navigation', work: 'Video', other: 'Français', pdf: 'CV as PDF',
+    skip: 'Skip to content', nav: 'Navigation', other: 'Français', pdf: 'CV as PDF',
     play: 'Playful versions', otherNotes: 'Other notes',
     origin: 'First published in French on <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>. This is a translation.',
     excerpt: 'Extract from a text published in French on <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>, translated.',
@@ -52,6 +52,7 @@ export const home = {
     <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
+  <a class="video" href="${YT}&amp;t=304s"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde avec Swann Le Vigouroux, octobre 2026"><span>Table ronde, octobre 2026</span></a>
 </section>
 
 <section>
@@ -61,13 +62,6 @@ export const home = {
     <li><span class="when">2018 - 2025</span><div><h3>Comet</h3><p>De développeur à CTO, avec une équipe passée de 8 à 15. Mise en relation de freelances et d’entreprises. Créer un portfolio y prenait 78 minutes, c’est passé à 12 avec l’IA.</p></div></li>
     <li><span class="when">2009 - 2018</span><div><h3>Transport maritime, publicité, télévision</h3><p>CMA CGM, une agence à Toronto, Anyware Video. <a href="${root}cv.html">CV et recommandations</a></p></div></li>
   </ol>
-</section>
-
-<section id="travail">
-  <h2>Vidéo</h2>
-  <ul class="notes">
-    <li><a href="${YT}&amp;t=304s">Table ronde : un second cerveau n’est pas une mémoire d’entreprise</a><span>octobre 2026</span></li>
-  </ul>
 </section>`,
   },
   en: {
@@ -81,6 +75,7 @@ export const home = {
     <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
+  <a class="video" href="${YT}&amp;t=304s" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel with Swann Le Vigouroux, in French, October 2026"><span>Panel in French, October 2026</span></a>
 </section>
 
 <section>
@@ -90,13 +85,6 @@ export const home = {
     <li><span class="when">2018 - 2025</span><div><h3>Comet</h3><p>From developer to CTO, with a team that grew from 8 to 15. A marketplace for freelancers and companies. Building a portfolio took 78 minutes, it went down to 12 with AI.</p></div></li>
     <li><span class="when">2009 - 2018</span><div><h3>Shipping, advertising, television</h3><p>CMA CGM, an agency in Toronto, Anyware Video. <a href="${root}en/cv.html">CV and recommendations</a></p></div></li>
   </ol>
-</section>
-
-<section id="travail">
-  <h2>Video</h2>
-  <ul class="notes">
-    <li><a href="${YT}&amp;t=304s">Panel: a second brain is not a company memory</a><span>in French, October 2026</span></li>
-  </ul>
 </section>`,
   },
 };
