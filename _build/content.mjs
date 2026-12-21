@@ -114,7 +114,7 @@ export const home = {
 const job = (when, title, where, items) => `<li><span class="when">${when}</span><div><h3>${title}</h3><p class="where">${where}</p>${items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : ''}</div></li>`;
 
 const parts_fr = root => ({ exp: `<ol class="path">
-${job('Depuis 01/2026', 'Freelance, lead technique', 'À distance', ['Développement avec des agents de code, des tests et une relecture humaine avant le merge.'])}
+${job('Depuis 01/2026', 'Freelance, lead technique', 'Deux grandes entreprises, dont un groupe international', ['Lead technique d’une plateforme internationale, déjà en production.', 'App mobile, web et architecture, écrites avec 9 agents IA.'])}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Équipe passée de 8 à 15 ingénieurs, répartis en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
 ${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
@@ -128,7 +128,7 @@ ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
 </div>
 <p class="small">Traduit de l’anglais. <a href="${root}en/index.html#recommendations">Lire les textes affichés en anglais</a></p>` });
 const parts_en = root => ({ exp: `<ol class="path">
-${job('Since 01/2026', 'Freelance, tech lead', 'Remote', ['Development with coding agents, tests, and human review before merging.'])}
+${job('Since 01/2026', 'Freelance, tech lead', 'Two large companies, one of them an international group', ['Tech lead of an international platform, already in production.', 'Mobile app, web app and architecture, written with 9 AI agents.'])}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Team grew from 8 to 15 engineers, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
 ${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
