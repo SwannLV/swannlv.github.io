@@ -1,86 +1,20 @@
-// Résultats des contrôles, affichés dans la note (à remettre à jour après chaque passage).
-const R = { PAGES: 16, LINKS: 33, FILES: 42 };
 const YT = 'https://www.youtube.com/watch?v=6n2mw5JkKuE';
 
 export const ui = {
   fr: {
-    skip: 'Aller au contenu', nav: 'Navigation', work: 'À voir et à lire', other: 'English', pdf: 'CV en PDF',
+    skip: 'Aller au contenu', nav: 'Navigation', work: 'Vidéo', other: 'English', pdf: 'CV en PDF',
     play: 'Versions ludiques', otherNotes: 'Autres notes',
     origin: 'Texte d’abord publié sur <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>, repris ici sans changement.',
     excerpt: 'Extrait d’un texte publié sur <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>.',
   },
   en: {
-    skip: 'Skip to content', nav: 'Navigation', work: 'Watch and read', other: 'Français', pdf: 'CV as PDF',
+    skip: 'Skip to content', nav: 'Navigation', work: 'Video', other: 'Français', pdf: 'CV as PDF',
     play: 'Playful versions', otherNotes: 'Other notes',
     origin: 'First published in French on <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>. This is a translation.',
     excerpt: 'Extract from a text published in French on <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>, translated.',
   },
 };
 
-export const notes = [
-  {
-    slug: 'la-memoire-d-un-projet', date: '2026-12-21', original: true,
-    fr: {
-      title: 'Comment je range la mémoire d’un projet', date: '21 décembre 2026',
-      description: 'Des fichiers texte, git, et une commande que j’appelle Dream. La version écrite de ma table ronde au Commit.',
-      html: `<p>J’en ai parlé au Commit en octobre, <a href="${YT}">la vidéo est ici</a>. Voici l’essentiel par écrit, pour ceux qui n’ont pas 32 minutes.</p>
-<p>Je suis parti du LLM Wiki d’Andrej Karpathy. C’est un petit texte qu’il invite à reprendre à sa sauce, un peu comme une bouture qu’on replante chez soi. Le mien a changé de mois en mois avec l’usage.</p>
-<p>Tout est dans des fichiers markdown et HTML, dans un repo git. Quand quelqu’un me donne une information sur le projet, en réunion ou sur Slack, je la passe à l’IA et elle l’enregistre. Le jour où un client pose une question, je n’ai pas à tout réexpliquer.</p>
-<p>J’ai coupé la mémoire automatique de Claude. Elle note des choses pendant qu’on discute, parfois des suppositions, et on ne les voit pas passer. Au bout d’un moment ça s’éloigne de la réalité.</p>
-<p>Je garde aussi les fichiers d’origine, les PDF par exemple. L’analyse qu’on en tire un jour prend des raccourcis, et elle peut être périmée trois mois après. Quand un nouveau modèle sort, je repasse mes projets avec lui en repartant des originaux.</p>
-<p>Il ne faut pas tout charger d’un coup. Une IA avec un contexte trop plein devient plus bête, comme nous après trop de réunions. La mienne sait où sont rangées les choses et va chercher ce qu’il lui faut selon la question. J’ai un fichier « hot » avec les sujets du moment, qui me sert de to-do list.</p>
-<p>Environ une fois par mois je lance une commande que j’ai appelée Dream, parce que c’est la nuit qu’on range ses souvenirs. Elle fait la liste de ce qui est vieux ou mal classé et me demande quoi en faire.</p>
-<p>Paul Chevalier, qui était à la table ronde, a soulevé un vrai problème : un dossier de markdown se copie en cinq secondes. Sur un projet où tout le monde a déjà les mêmes accès, je vis avec. Pour la mémoire de toute une entreprise il faut gérer les droits, et mon système ne le fait pas.</p>
-<p>Si vous voulez essayer, commencez avec un dossier et trois fichiers. Ça se remodèle très bien après.</p>`,
-    },
-    en: {
-      title: 'How I organise a project’s memory', date: '21 December 2026',
-      description: 'Text files, git, and a command I call Dream. The written version of my panel at Commit.',
-      html: `<p>I talked about this at Commit in October, <a href="${YT}">the video is here</a> (in French). This is the short written version, for those who don’t have 32 minutes.</p>
-<p>I started from Andrej Karpathy’s LLM Wiki. It’s a short text he invites people to adapt, a bit like a cutting you replant at home. Mine has changed month after month as I used it.</p>
-<p>Everything is in markdown and HTML files, in a git repo. When someone gives me a piece of information about the project, in a meeting or on Slack, I pass it to the AI and it records it. The day a client asks a question, I don’t have to explain everything again.</p>
-<p>I turned off Claude’s automatic memory. It writes things down while you talk, sometimes guesses, and you don’t see them go by. After a while it drifts away from reality.</p>
-<p>I also keep the original files, PDFs for example. The analysis you get from them one day takes shortcuts, and it can be out of date three months later. When a new model comes out, I go over my projects again with it, starting from the originals.</p>
-<p>You shouldn’t load everything at once. An AI with an overfull context gets dumber, like us after too many meetings. Mine knows where things are stored and fetches what it needs for the question. I have a “hot” file with the current topics, which I use as a to-do list.</p>
-<p>About once a month I run a command I named Dream, because we sort our memories at night. It lists what is old or misfiled and asks me what to do with it.</p>
-<p>Paul Chevalier, who was on the panel, raised a real problem: a folder of markdown can be copied in five seconds. On a project where everyone already has the same access, I live with it. For a whole company’s memory you need to manage permissions, and my system doesn’t.</p>
-<p>If you want to try, start with a folder and three files. It’s easy to reshape later.</p>`,
-    },
-  },
-  {
-    slug: 'verifier-le-travail-d-un-agent', date: '2026-12-21', original: true,
-    fr: {
-      title: 'Deux erreurs de Claude en refaisant ce site', date: '21 décembre 2026',
-      description: 'Une phrase inventée et un script qui ne lisait aucun fichier.',
-      html: `<p>J’ai refait ce site avec Claude Code. J’avais écrit au départ ce que je voulais pouvoir vérifier à la fin, en particulier une source pour chaque chiffre et aucun nom de client confidentiel. Deux erreurs valent la peine d’être racontées.</p>
-<p>La première est une phrase. Pour parler du passage de 78 à 12 minutes chez Comet, Claude avait mis en titre « aller plus vite sans changer d’équipe ». Rien dans mes documents ne dit ça. Aucun test ne pouvait le voir, il a fallu reprendre les textes en face des sources.</p>
-<p>La deuxième est dans un script de contrôle, qui devait chercher des mots interdits dans les pages. En simplifiant :</p>
-<pre><code>P="index.html cv.html"
-grep -ci 'tarif' $P</code></pre>
-<p>En zsh, <code>$P</code> n’est pas découpé aux espaces. <code>grep</code> cherchait donc un fichier appelé « index.html cv.html », qui n’existe pas. Le script affichait un résultat vide et continuait. On pouvait très bien lire « rien trouvé ». Avec un tableau ça marche :</p>
-<pre><code>P=(index.html cv.html)
-grep -ci 'tarif' $P</code></pre>
-<p>Depuis, les scripts affichent le nombre de fichiers lus et s’arrêtent en erreur s’il est à zéro. Au dernier passage : ${R.PAGES} pages ouvertes dans Chrome, ${R.LINKS} liens internes suivis, ${R.FILES} fichiers fouillés. La liste des noms à chercher n’est évidemment pas dans le repo.</p>
-<p>Je n’ai pas chronométré, donc je ne sais pas dire combien de temps j’ai gagné. Le code est <a href="https://github.com/SwannLV/swannlv.github.io/tree/master/_build">sur GitHub</a>.</p>`,
-    },
-    en: {
-      title: 'Two mistakes Claude made rebuilding this site', date: '21 December 2026',
-      description: 'A made-up sentence, and a script that read no files.',
-      html: `<p>I rebuilt this site with Claude Code. Before starting I wrote down what I wanted to be able to check at the end, mainly a source for every number and no confidential client name. Two mistakes are worth telling.</p>
-<p>The first is a sentence. To talk about going from 78 to 12 minutes at Comet, Claude had used the title “going faster with the same team”. Nothing in my documents says that. No test could have seen it, the texts had to be read against the sources.</p>
-<p>The second is in a check script that was meant to look for forbidden words in the pages. Simplified:</p>
-<pre><code>P="index.html cv.html"
-grep -ci 'tarif' $P</code></pre>
-<p>In zsh, <code>$P</code> is not split on spaces. So <code>grep</code> was looking for a file called “index.html cv.html”, which doesn’t exist. The script printed an empty result and carried on. You could easily read that as “nothing found”. With an array it works:</p>
-<pre><code>P=(index.html cv.html)
-grep -ci 'tarif' $P</code></pre>
-<p>Since then the scripts print how many files they read and fail if it’s zero. On the last run: ${R.PAGES} pages opened in Chrome, ${R.LINKS} internal links followed, ${R.FILES} files searched. The list of names to look for is obviously not in the repo.</p>
-<p>I didn’t time it, so I can’t say how much time I saved. The code is <a href="https://github.com/SwannLV/swannlv.github.io/tree/master/_build">on GitHub</a>.</p>`,
-    },
-  },
-];
-
-const noteList = lang => root => notes.map(n => `<li><a href="${lang === 'en' ? root + 'en/' : root}notes/${n.slug}.html">${n[lang].title}</a><time datetime="${n.date}">${n[lang].date}</time></li>`).join('\n');
 
 const recos = [
   ['Jérémy Levy', 'Tech Lead @ Comet',
@@ -130,10 +64,9 @@ export const home = {
 </section>
 
 <section id="travail">
-  <h2>À voir et à lire</h2>
+  <h2>Vidéo</h2>
   <ul class="notes">
-    <li><a href="${YT}&amp;t=304s">Table ronde : un second cerveau n’est pas une mémoire d’entreprise</a><span>vidéo, octobre 2026</span></li>
-${noteList('fr')(root)}
+    <li><a href="${YT}&amp;t=304s">Table ronde : un second cerveau n’est pas une mémoire d’entreprise</a><span>octobre 2026</span></li>
   </ul>
 </section>`,
   },
@@ -160,10 +93,9 @@ ${noteList('fr')(root)}
 </section>
 
 <section id="travail">
-  <h2>Watch and read</h2>
+  <h2>Video</h2>
   <ul class="notes">
-    <li><a href="${YT}&amp;t=304s">Panel: a second brain is not a company memory</a><span>video in French, October 2026</span></li>
-${noteList('en')(root)}
+    <li><a href="${YT}&amp;t=304s">Panel: a second brain is not a company memory</a><span>in French, October 2026</span></li>
   </ul>
 </section>`,
   },
@@ -264,7 +196,7 @@ export const tech = {
 <h1>Vous avez une équipe de développement</h1>
 <p>Les licences d’IA sont payées, certains s’en servent beaucoup, d’autres pas du tout. Je peux vous aider à en faire quelque chose.</p>
 <p>On regarde où le travail bloque, puis on s’y met avec l’équipe sur un vrai projet.</p>
-<p>J’ai été CTO de Comet. Aujourd’hui je suis lead technique en freelance, et je travaille tous les jours avec des agents. Un humain relit toujours avant de merger. <a href="${root}notes/la-memoire-d-un-projet.html">Comment je range tout ça</a>.</p>
+<p>J’ai été CTO de Comet. Aujourd’hui je suis lead technique en freelance, et je travaille tous les jours avec des agents. Un humain relit toujours avant de merger.</p>
 <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>`,
   },
   en: {
@@ -274,7 +206,7 @@ export const tech = {
 <h1>You have a development team</h1>
 <p>The AI licences are paid for, some people use them a lot, others not at all. I can help you make something of it.</p>
 <p>We look at where the work gets stuck, then get to it with the team on a real project.</p>
-<p>I was CTO of Comet. Today I’m a freelance tech lead, and I work with agents every day. A human always reviews before merging. <a href="${root}en/notes/la-memoire-d-un-projet.html">How I organise all that</a>.</p>
+<p>I was CTO of Comet. Today I’m a freelance tech lead, and I work with agents every day. A human always reviews before merging.</p>
 <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>`,
   },
 };

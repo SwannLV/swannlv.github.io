@@ -2,7 +2,7 @@
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { home, cv, owners, tech, notes, ui } from './content.mjs';
+import { home, cv, owners, tech, ui } from './content.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://swannlv.github.io/';
@@ -68,23 +68,4 @@ for (const lang of ['fr', 'en']) {
   page({ lang, path: 'cv.html', cls: 'cv', ...cv[lang] });
   page({ lang, path: 'equipes-tech.html', cls: 'cv owners', ...tech[lang] });
   page({ lang, path: 'dirigeants.html', cls: 'cv owners', ...owners[lang] });
-  for (const n of notes) {
-    const c = n[lang];
-    page({
-      lang, path: `notes/${n.slug}.html`, cls: 'note', type: 'article',
-      title: `${c.title} · Swann Le Vigouroux`, description: c.description,
-      body: root => `<article>
-<p class="meta"><time datetime="${n.date}">${c.date}</time></p>
-<h1>${c.title}</h1>
-${c.html}
-${n.original ? '' : `<p class="origin">${ui[lang][n.excerpt ? 'excerpt' : 'origin']}</p>`}
-</article>
-<nav class="more" aria-label="${ui[lang].otherNotes}">
-<h2>${ui[lang].otherNotes}</h2>
-<ul>
-${notes.filter(o => o !== n).map(o => `<li><a href="${o.slug}.html">${o[lang].title}</a> <time datetime="${o.date}">${o[lang].date}</time></li>`).join('\n')}
-</ul>
-</nav>`,
-    });
-  }
 }
