@@ -43,13 +43,13 @@ const recoItem = (q, name, role, lang) => `<figure><blockquote${lang ? ` lang="$
 export const home = {
   fr: {
     title: 'Swann Le Vigouroux, ex-CTO freelance',
-    description: 'Ancien CTO de Comet. Je peux vous aider à travailler avec l’IA.',
+    description: 'Développeur, chef d’équipe, CTO. 17 ans de tech. Je peux vous aider.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
-  <h1>Je suis Swann, ancien CTO. Je peux vous aider à travailler avec l’IA.</h1>
+  <h1>Développeur, chef d’équipe, CTO. 17 ans de tech.</h1>
   <div class="prose">
-    <p>Que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
+    <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
 </section>
@@ -72,13 +72,13 @@ export const home = {
   },
   en: {
     title: 'Swann Le Vigouroux, freelance ex-CTO',
-    description: 'Former CTO of Comet. I can help you work with AI.',
+    description: 'Developer, team lead, CTO. 17 years in tech. I can help.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
-  <h1>I’m Swann, a former CTO. I can help you work with AI.</h1>
+  <h1>Developer, team lead, CTO. 17 years in tech.</h1>
   <div class="prose">
-    <p>Whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
+    <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
 </section>
@@ -109,7 +109,7 @@ export const cv = {
     description: 'Parcours complet : Comet, CMA CGM, Toronto, télévision. 17 ans de développement et de direction technique.',
     body: root => `
 <h1>Swann Le Vigouroux</h1>
-<p class="lede">Ancien CTO. Je peux vous aider à travailler avec l’IA. 17 ans de développement. Aix-en-Provence et à distance. Français, anglais (3 ans à Toronto).</p>
+<p class="lede">Développeur, chef d’équipe, CTO. 17 ans de tech. Aix-en-Provence et à distance. Français, anglais (3 ans à Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux.pdf">Télécharger en PDF</a></p>
 <h2>Expérience</h2>
 <ol class="path">
@@ -140,7 +140,7 @@ ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
     description: 'Full background: Comet, CMA CGM, Toronto, television. 17 years of development and technical leadership.',
     body: root => `
 <h1>Swann Le Vigouroux</h1>
-<p class="lede">Former CTO. I can help you work with AI. 17 years of development. Aix-en-Provence and remote. French, English (3 years in Toronto).</p>
+<p class="lede">Developer, team lead, CTO. 17 years in tech. Aix-en-Provence and remote. French, English (3 years in Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/en/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux-en.pdf">Download as PDF</a></p>
 <h2>Experience</h2>
 <ol class="path">
