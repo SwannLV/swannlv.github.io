@@ -19,6 +19,15 @@ a:hover{text-decoration-thickness:2px}
 .top a{color:var(--ink);text-decoration:none}.top a:hover{text-decoration:underline}
 .top .name{font-weight:700}
 .top nav{display:flex;gap:1.5rem}
+.top nav{align-items:baseline}
+.langs{display:inline-flex;border:1px solid var(--line);border-radius:999px;font-size:.875rem;font-weight:600;letter-spacing:.04em;overflow:hidden}
+.langs>*{padding:.15rem .7rem}
+.langs [aria-current]{background:var(--ink);color:var(--bg)}
+.langs a{color:var(--soft)}
+.suggest{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin-bottom:1.5rem;padding:.7rem 1rem;background:var(--tint);border-radius:.5rem;font-size:.9375rem}
+.suggest[hidden]{display:none}
+.suggest a{font-weight:600}
+.suggest button{margin-left:auto;background:none;border:0;color:var(--soft);font:inherit;font-size:1.25rem;line-height:1;cursor:pointer;padding:.2rem .4rem}
 
 section{display:grid;grid-template-columns:11rem minmax(0,1fr);column-gap:2.5rem;padding:3.5rem 0;border-top:1px solid var(--line)}
 section>*{grid-column:2}
