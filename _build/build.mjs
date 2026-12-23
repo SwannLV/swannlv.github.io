@@ -7,7 +7,7 @@ import { home, cv, owners, tech, ui } from './content.mjs';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://swannlv.github.io/';
 
-function page({ lang, path, title, description, body, cls = '', type = 'website' }) {
+function page({ lang, path, title, description, body, cls = '', type = 'website', ld = null }) {
   const t = ui[lang];
   const depth = (lang === 'en' ? 'en/' + path : path).split('/').length - 1;
   const root = '../'.repeat(depth);
@@ -35,7 +35,7 @@ function page({ lang, path, title, description, body, cls = '', type = 'website'
 <link rel="icon" href="${root}assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="${root}assets/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${root}assets/site.css">
-</head>
+${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : ''}</head>
 <body${cls ? ` class="${cls}"` : ''}>
 <a class="skip" href="#main">${t.skip}</a>
 <header class="top">
@@ -65,8 +65,89 @@ ${body(root)}
 }
 
 for (const lang of ['fr', 'en']) {
-  page({ lang, path: 'index.html', ...home[lang] });
+  page({ lang, path: 'index.html', ...home[lang], ld: person(lang) });
   page({ lang, path: 'cv.html', cls: 'cv', ...cv[lang] });
   page({ lang, path: 'equipes-tech.html', cls: 'cv owners', ...tech[lang] });
   page({ lang, path: 'dirigeants.html', cls: 'cv owners', ...owners[lang] });
 }
+
+// Données structurées de la page d’accueil (moteurs de recherche et agents IA)
+function person(lang) {
+  const en = lang === 'en';
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: 'Swann Le Vigouroux',
+    url: en ? SITE + 'en/' : SITE,
+    image: SITE + 'assets/swann.jpg',
+    jobTitle: en ? 'Freelance ex-CTO, tech lead' : 'Ex-CTO freelance, lead technique',
+    description: home[lang].description,
+    sameAs: ['https://www.linkedin.com/in/swannlv'],
+    knowsLanguage: ['fr', 'en'],
+    knowsAbout: en
+      ? ['Company memory', 'Claude Code', 'Multi-agent orchestration', 'RAG pipelines', 'LLM in production', 'Engineering management', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform']
+      : ['Mémoire d’entreprise', 'Claude Code', 'Orchestration multi-agents', 'Pipelines RAG', 'LLM en production', 'Management d’équipes techniques', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform'],
+    alumniOf: { '@type': 'CollegeOrUniversity', name: 'Aix-Marseille Université' },
+    hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Professional Scrum Master I', recognizedBy: { '@type': 'Organization', name: 'Scrum.org' } },
+    subjectOf: { '@type': 'VideoObject', name: en ? 'Panel: second brain vs company memory (in French)' : 'Table ronde : second brain vs mémoire d’entreprise', url: 'https://www.youtube.com/watch?v=6n2mw5JkKuE', thumbnailUrl: SITE + 'assets/table-ronde.jpg', uploadDate: '2026-10' },
+  };
+}
+
+// Fichiers pour les robots : robots.txt, sitemap.xml, llms.txt
+const urls = ['', 'cv.html', 'equipes-tech.html', 'dirigeants.html'];
+writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *
+Allow: /
+
+# Agents IA : bienvenus
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: CCBot
+Allow: /
+
+Sitemap: ${SITE}sitemap.xml
+`);
+writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+${urls.flatMap(u => ['', 'en/'].map(l => `  <url><loc>${SITE}${l}${u}</loc><xhtml:link rel="alternate" hreflang="fr" href="${SITE}${u}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}en/${u}"/></url>`)).join('\n')}
+</urlset>
+`);
+writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
+
+> Freelance ex-CTO and tech lead, based in France, working in French and English. Developer, team lead, CTO: 17 years in tech. Has a soft spot for company memory: a knowledge base per project, read by the team and by its AI agents. Can help companies with a development team, and companies with no CTO at all.
+
+Contact: see the home page, or https://www.linkedin.com/in/swannlv
+
+## Profile
+
+- Since 01/2026: freelance tech lead for two large companies, including an international group. Tech lead of an international platform already in production. Mobile app, web and architecture written with 9 AI agents.
+- 2026: company memory in all his projects, from large groups to small organisations. Confidential knowledge stays apart, with its own access rights.
+- 2018-2025: Comet (freelance matching platform, Paris): developer, team lead, engineering manager (team grown from 8 to 15 engineers), then CTO (9 engineers). Generative AI matching engine.
+- 2016-2018: CMA CGM, lead developer, worldwide booking platform.
+- 2012-2016: Toronto, creative agency and freelance web development.
+- 2009-2012: live TV graphics engine in C++.
+- AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLM in production, business workflow automation.
+- Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
+- Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
+
+## Pages
+
+- [Home and full experience (English)](${SITE}en/)
+- [Accueil et expérience complète (français)](${SITE})
+- [CV](${SITE}en/cv.html)
+- [For tech teams](${SITE}en/equipes-tech.html)
+- [For companies without a CTO](${SITE}en/dirigeants.html)
+- [CV as PDF, English](${SITE}swann-le-vigouroux-en.pdf)
+- [CV en PDF, français](${SITE}swann-le-vigouroux.pdf)
+
+## Optional
+
+- [Panel: second brain vs company memory, in French, October 2026](https://www.youtube.com/watch?v=6n2mw5JkKuE)
+`);
+console.log('robots.txt, sitemap.xml, llms.txt');

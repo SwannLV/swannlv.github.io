@@ -1,0 +1,31 @@
+# Swann Le Vigouroux
+
+> Freelance ex-CTO and tech lead, based in France, working in French and English. Developer, team lead, CTO: 17 years in tech. Has a soft spot for company memory: a knowledge base per project, read by the team and by its AI agents. Can help companies with a development team, and companies with no CTO at all.
+
+Contact: see the home page, or https://www.linkedin.com/in/swannlv
+
+## Profile
+
+- Since 01/2026: freelance tech lead for two large companies, including an international group. Tech lead of an international platform already in production. Mobile app, web and architecture written with 9 AI agents.
+- 2026: company memory in all his projects, from large groups to small organisations. Confidential knowledge stays apart, with its own access rights.
+- 2018-2025: Comet (freelance matching platform, Paris): developer, team lead, engineering manager (team grown from 8 to 15 engineers), then CTO (9 engineers). Generative AI matching engine.
+- 2016-2018: CMA CGM, lead developer, worldwide booking platform.
+- 2012-2016: Toronto, creative agency and freelance web development.
+- 2009-2012: live TV graphics engine in C++.
+- AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLM in production, business workflow automation.
+- Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
+- Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
+
+## Pages
+
+- [Home and full experience (English)](https://swannlv.github.io/en/)
+- [Accueil et expérience complète (français)](https://swannlv.github.io/)
+- [CV](https://swannlv.github.io/en/cv.html)
+- [For tech teams](https://swannlv.github.io/en/equipes-tech.html)
+- [For companies without a CTO](https://swannlv.github.io/en/dirigeants.html)
+- [CV as PDF, English](https://swannlv.github.io/swann-le-vigouroux-en.pdf)
+- [CV en PDF, français](https://swannlv.github.io/swann-le-vigouroux.pdf)
+
+## Optional
+
+- [Panel: second brain vs company memory, in French, October 2026](https://www.youtube.com/watch?v=6n2mw5JkKuE)
