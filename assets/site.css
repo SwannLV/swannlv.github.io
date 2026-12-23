@@ -36,6 +36,7 @@ h3{font-size:1.1875rem;line-height:1.35;font-weight:700}
 
 .intro{grid-template-columns:11rem minmax(0,1fr) 20rem;align-items:start}
 .intro>h1,.intro>.prose{grid-column:2}
+.lang{font-weight:600}
 .video{position:relative;display:block;grid-column:3;grid-row:1/span 2;color:var(--soft);font-size:.9375rem;text-decoration:none}
 .video:hover{text-decoration:underline}
 .video img{width:100%;border-radius:4px;margin-bottom:.5rem}

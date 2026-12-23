@@ -50,6 +50,7 @@ export const home = {
   <h1>Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire.</h1>
   <div class="prose">
     <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
+    <p class="lang">Je travaille en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
   <a class="video" href="${YT}"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde avec Swann Le Vigouroux, octobre 2026"><span>Table ronde, octobre 2026</span></a>
@@ -84,6 +85,7 @@ export const home = {
   <h1>Developer, team lead, CTO. 17 years in tech. I like building things.</h1>
   <div class="prose">
     <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
+    <p class="lang">I work in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
   <a class="video" href="${YT}" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel with Swann Le Vigouroux, in French, October 2026"><span>Panel in French, October 2026</span></a>
@@ -149,7 +151,7 @@ export const cv = {
     description: 'Parcours complet : Comet, CMA CGM, Toronto, télévision. 17 ans de développement et de direction technique.',
     body: root => `
 <h1>Swann Le Vigouroux</h1>
-<p class="lede">Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire. Aix-en-Provence et à distance. Français, anglais (3 ans à Toronto).</p>
+<p class="lede">Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire. Aix-en-Provence et à distance. Français et anglais professionnel (3 ans à Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux.pdf">Télécharger en PDF</a></p>
 <h2>Expérience</h2>
 ${parts_fr(root).exp}
@@ -167,7 +169,7 @@ ${parts_fr(root).recos}
     description: 'Full background: Comet, CMA CGM, Toronto, television. 17 years of development and technical leadership.',
     body: root => `
 <h1>Swann Le Vigouroux</h1>
-<p class="lede">Developer, team lead, CTO. 17 years in tech. I like building things. Aix-en-Provence and remote. French, English (3 years in Toronto).</p>
+<p class="lede">Developer, team lead, CTO. 17 years in tech. I like building things. Aix-en-Provence and remote. English and French, both professional (3 years in Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/en/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux-en.pdf">Download as PDF</a></p>
 <h2>Experience</h2>
 ${parts_en(root).exp}
