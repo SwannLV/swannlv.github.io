@@ -54,7 +54,7 @@ export const home = {
     <p class="lang">Je travaille en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
-  <a class="video" href="${YT}"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde, second brain vs mémoire d’entreprise, avec Swann Le Vigouroux, octobre 2026"><span>Table ronde : second brain vs mémoire d’entreprise, octobre 2026</span></a>
+  <a class="video" href="${YT}"><span class="thumb"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde, second brain vs mémoire d’entreprise, avec Swann Le Vigouroux, octobre 2026"></span><span>Table ronde : second brain vs mémoire d’entreprise, octobre 2026</span></a>
 </section>
 
 <section>
@@ -90,7 +90,7 @@ export const home = {
     <p class="lang">I work in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
-  <a class="video" href="${YT}" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel, second brain vs company memory, with Swann Le Vigouroux, in French, October 2026"><span>Panel: second brain vs company memory, in French, October 2026</span></a>
+  <a class="video" href="${YT}" hreflang="fr"><span class="thumb"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel, second brain vs company memory, with Swann Le Vigouroux, in French, October 2026"></span><span>Panel: second brain vs company memory, in French, October 2026</span></a>
 </section>
 
 <section>
