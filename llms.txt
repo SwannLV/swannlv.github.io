@@ -2,7 +2,11 @@
 
 > Freelance ex-CTO and tech lead, based in France, working in French and English. Developer, team lead, CTO: 17 years in tech. Has a soft spot for company memory: a knowledge base per project, read by the team and by its AI agents. Can help companies with a development team, and companies with no CTO at all.
 
-Contact: see the home page, or https://www.linkedin.com/in/swannlv
+## Contact
+
+- Email: swann.lvgx@gmail.com
+- LinkedIn: https://www.linkedin.com/in/swannlv
+- Website: https://swannlv.github.io/
 
 ## Profile
 
@@ -15,6 +19,14 @@ Contact: see the home page, or https://www.linkedin.com/in/swannlv
 - AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLM in production, business workflow automation.
 - Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
 - Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
+
+## Projects
+
+- Comet: matching engine with generative AI. Portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of one hour.
+- Comet: full rebuild of the platform in TypeScript, Node.js, React and AWS serverless.
+- CMA CGM: worldwide booking platform, and a C++ engine that calculates shipping routes.
+- Union Advertising (Toronto): shoppersdrugmart.ca, portal of a large Canadian pharmacy chain, and interactive installations (WebGL, Three.js, Arduino, laser).
+- Anyware Video: live graphics and video overlay engine in C++ and .Net, installed at TF1, AB Productions, LCP and Gameone.
 
 ## Pages
 

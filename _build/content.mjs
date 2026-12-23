@@ -188,7 +188,7 @@ ${parts_en(root).recos}
 
 export const owners = {
   fr: {
-    title: 'Direction technique à temps partagé',
+    title: 'Direction technique à temps partagé | Swann Le Vigouroux',
     description: 'Pour les entreprises qui n’ont pas de directeur technique et qui dépendent d’un prestataire informatique.',
     body: root => `
 <h1>Vous n’avez pas de CTO</h1>
@@ -197,7 +197,7 @@ export const owners = {
 <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>`,
   },
   en: {
-    title: 'Part-time technical leadership',
+    title: 'Part-time technical leadership | Swann Le Vigouroux',
     description: 'For companies that have no CTO and depend on an IT supplier.',
     body: root => `
 <h1>You have no CTO</h1>
@@ -209,7 +209,7 @@ export const owners = {
 
 export const tech = {
   fr: {
-    title: 'Les agents IA dans une équipe de développement',
+    title: 'Les agents IA dans une équipe de développement | Swann Le Vigouroux',
     description: 'Comment je travaille avec une équipe de développeurs qui a déjà des outils d’IA.',
     body: root => `
 <h1>Vous avez une équipe de développement</h1>
@@ -219,7 +219,7 @@ export const tech = {
 <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>`,
   },
   en: {
-    title: 'AI agents in a development team',
+    title: 'AI agents in a development team | Swann Le Vigouroux',
     description: 'How I work with a team of developers that already has AI tools.',
     body: root => `
 <h1>You have a development team</h1>

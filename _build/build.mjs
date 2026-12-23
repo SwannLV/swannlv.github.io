@@ -1,5 +1,6 @@
 // Construit les pages du site en HTML simple. Usage : node _build/build.mjs
 import { writeFileSync, mkdirSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { home, cv, owners, tech, ui } from './content.mjs';
@@ -25,7 +26,9 @@ function page({ lang, path, title, description, body, cls = '', type = 'website'
 <link rel="canonical" href="${lang === 'en' ? urlEn : urlFr}">
 <link rel="alternate" hreflang="fr" href="${urlFr}">
 <link rel="alternate" hreflang="en" href="${urlEn}">
+<link rel="alternate" hreflang="x-default" href="${urlFr}">
 <meta property="og:type" content="${type}">
+<meta property="og:site_name" content="Swann Le Vigouroux">
 <meta property="og:title" content="${title}">
 <meta property="og:description" content="${description}">
 <meta property="og:url" content="${lang === 'en' ? urlEn : urlFr}">
@@ -74,9 +77,9 @@ for (const lang of ['fr', 'en']) {
 // Données structurées de la page d’accueil (moteurs de recherche et agents IA)
 function person(lang) {
   const en = lang === 'en';
-  return {
-    '@context': 'https://schema.org',
+  const person = {
     '@type': 'Person',
+    '@id': SITE + '#person',
     name: 'Swann Le Vigouroux',
     url: en ? SITE + 'en/' : SITE,
     image: SITE + 'assets/swann.jpg',
@@ -89,11 +92,23 @@ function person(lang) {
       : ['Mémoire d’entreprise', 'Claude Code', 'Orchestration multi-agents', 'Pipelines RAG', 'LLM en production', 'Management d’équipes techniques', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform'],
     alumniOf: { '@type': 'CollegeOrUniversity', name: 'Aix-Marseille Université' },
     hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Professional Scrum Master I', recognizedBy: { '@type': 'Organization', name: 'Scrum.org' } },
-    subjectOf: { '@type': 'VideoObject', name: en ? 'Panel: second brain vs company memory (in French)' : 'Table ronde : second brain vs mémoire d’entreprise', url: 'https://www.youtube.com/watch?v=6n2mw5JkKuE', thumbnailUrl: SITE + 'assets/table-ronde.jpg', uploadDate: '2026-10' },
+    subjectOf: { '@type': 'VideoObject', name: en ? 'Panel: second brain vs company memory (in French)' : 'Table ronde : second brain vs mémoire d’entreprise', url: 'https://www.youtube.com/watch?v=6n2mw5JkKuE', thumbnailUrl: SITE + 'assets/table-ronde.jpg', uploadDate: '2026-10-16T05:46:19-07:00' },
   };
+  const website = {
+    '@type': 'WebSite',
+    '@id': SITE + '#website',
+    name: 'Swann Le Vigouroux',
+    url: SITE,
+    inLanguage: ['fr', 'en'],
+    publisher: { '@id': SITE + '#person' },
+  };
+  return { '@context': 'https://schema.org', '@graph': [website, person] };
 }
 
 // Fichiers pour les robots : robots.txt, sitemap.xml, llms.txt
+// Date de dernière modification : aujourd’hui si le fichier a changé depuis le dernier commit, sinon la date de ce commit.
+const git = (...args) => execFileSync('git', args, { cwd: ROOT }).toString().trim();
+const lastmod = file => (git('status', '--porcelain', '--', file) ? new Date().toISOString().slice(0, 10) : git('log', '-1', '--format=%cs', '--', file));
 const urls = ['', 'cv.html', 'equipes-tech.html', 'dirigeants.html'];
 writeFileSync(join(ROOT, 'robots.txt'), `User-agent: *
 Allow: /
@@ -115,14 +130,19 @@ Sitemap: ${SITE}sitemap.xml
 `);
 writeFileSync(join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urls.flatMap(u => ['', 'en/'].map(l => `  <url><loc>${SITE}${l}${u}</loc><xhtml:link rel="alternate" hreflang="fr" href="${SITE}${u}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}en/${u}"/></url>`)).join('\n')}
+${urls.flatMap(u => ['', 'en/'].map(l => `  <url><loc>${SITE}${l}${u}</loc><lastmod>${lastmod(l + (u || 'index.html'))}</lastmod><xhtml:link rel="alternate" hreflang="fr" href="${SITE}${u}"/><xhtml:link rel="alternate" hreflang="en" href="${SITE}en/${u}"/><xhtml:link rel="alternate" hreflang="x-default" href="${SITE}${u}"/></url>`)).join('\n')}
+  <url><loc>${SITE}cv-swann-team.html</loc><lastmod>${lastmod('cv-swann-team.html')}</lastmod></url>
 </urlset>
 `);
 writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
 
 > Freelance ex-CTO and tech lead, based in France, working in French and English. Developer, team lead, CTO: 17 years in tech. Has a soft spot for company memory: a knowledge base per project, read by the team and by its AI agents. Can help companies with a development team, and companies with no CTO at all.
 
-Contact: see the home page, or https://www.linkedin.com/in/swannlv
+## Contact
+
+- Email: swann.lvgx@gmail.com
+- LinkedIn: https://www.linkedin.com/in/swannlv
+- Website: ${SITE}
 
 ## Profile
 
@@ -135,6 +155,14 @@ Contact: see the home page, or https://www.linkedin.com/in/swannlv
 - AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLM in production, business workflow automation.
 - Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
 - Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
+
+## Projects
+
+- Comet: matching engine with generative AI. Portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of one hour.
+- Comet: full rebuild of the platform in TypeScript, Node.js, React and AWS serverless.
+- CMA CGM: worldwide booking platform, and a C++ engine that calculates shipping routes.
+- Union Advertising (Toronto): shoppersdrugmart.ca, portal of a large Canadian pharmacy chain, and interactive installations (WebGL, Three.js, Arduino, laser).
+- Anyware Video: live graphics and video overlay engine in C++ and .Net, installed at TF1, AB Productions, LCP and Gameone.
 
 ## Pages
 
