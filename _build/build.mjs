@@ -23,7 +23,7 @@ function page({ lang, path, title, description, body, cls = '', type = 'website'
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${description}">
-<link rel="canonical" href="${lang === 'en' ? urlEn : urlFr}">
+${lang === 'fr' && path === 'index.html' ? '<meta name="google-site-verification" content="3S1ihiBazR7SJdKUzXe-GlrzheiAaHKgocnWLg7euhs">\n' : ''}<link rel="canonical" href="${lang === 'en' ? urlEn : urlFr}">
 <link rel="alternate" hreflang="fr" href="${urlFr}">
 <link rel="alternate" hreflang="en" href="${urlEn}">
 <link rel="alternate" hreflang="x-default" href="${urlFr}">
