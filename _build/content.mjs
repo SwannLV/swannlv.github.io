@@ -53,7 +53,7 @@ export const home = {
     <p class="lang">Je travaille en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
-  <a class="video" href="${YT}"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde avec Swann Le Vigouroux, octobre 2026"><span>Table ronde, octobre 2026</span></a>
+  <a class="video" href="${YT}"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde sur les second brains avec Swann Le Vigouroux, octobre 2026"><span>Table ronde sur les second brains, octobre 2026</span></a>
 </section>
 
 <section>
@@ -88,7 +88,7 @@ export const home = {
     <p class="lang">I work in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
-  <a class="video" href="${YT}" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel with Swann Le Vigouroux, in French, October 2026"><span>Panel in French, October 2026</span></a>
+  <a class="video" href="${YT}" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel on second brains with Swann Le Vigouroux, in French, October 2026"><span>Panel on second brains, in French, October 2026</span></a>
 </section>
 
 <section>
