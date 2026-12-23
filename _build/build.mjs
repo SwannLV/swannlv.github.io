@@ -46,9 +46,7 @@ function page({ lang, path, title, description, body, cls = '', type = 'website'
       ? `<a href="${other}" hreflang="fr" lang="fr" aria-label="Version française">FR</a><span aria-current="page">EN</span>`
       : `<span aria-current="page">FR</span><a href="${other}" hreflang="en" lang="en" aria-label="English version">EN</a>`}</span>
   </nav>
-</header>${lang === 'fr' ? `
-<p class="suggest" id="suggest" lang="en" hidden>This page is also available in English. <a href="${other}" hreflang="en">Read it in English</a> <button type="button" aria-label="Close">×</button></p>
-<script>(()=>{const l=(navigator.languages&&navigator.languages[0])||navigator.language||'';let k;try{k=localStorage.getItem('lang-ok')}catch(e){}if(/^fr/i.test(l)||k)return;const b=document.getElementById('suggest');b.hidden=false;b.querySelector('button').onclick=()=>{b.hidden=true;try{localStorage.setItem('lang-ok','1')}catch(e){}}})()</script>` : ''}
+</header>
 <main id="main">
 ${body(root)}
 </main>

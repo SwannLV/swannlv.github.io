@@ -43,17 +43,18 @@ const recoItem = (q, name, role, lang) => `<figure><blockquote${lang ? ` lang="$
 export const home = {
   fr: {
     title: 'Swann Le Vigouroux, ex-CTO freelance',
-    description: 'Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire. Je peux vous aider.',
+    description: 'Développeur, chef d’équipe, CTO. 17 ans de tech. J’ai un faible pour la mémoire d’entreprise. Je peux vous aider.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire.</h1>
   <div class="prose">
+    <p class="spec">J’ai un faible pour la <a href="#memoire">mémoire d’entreprise</a>.</p>
     <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">Je travaille en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
-  <a class="video" href="${YT}"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde sur les second brains avec Swann Le Vigouroux, octobre 2026"><span>Table ronde sur les second brains, octobre 2026</span></a>
+  <a class="video" href="${YT}"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde, second brain vs mémoire d’entreprise, avec Swann Le Vigouroux, octobre 2026"><span>Table ronde : second brain vs mémoire d’entreprise, octobre 2026</span></a>
 </section>
 
 <section>
@@ -78,17 +79,18 @@ export const home = {
   },
   en: {
     title: 'Swann Le Vigouroux, freelance ex-CTO',
-    description: 'Developer, team lead, CTO. 17 years in tech. I like building things. I can help.',
+    description: 'Developer, team lead, CTO. 17 years in tech. I have a soft spot for company memory. I can help.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Developer, team lead, CTO. 17 years in tech. I like building things.</h1>
   <div class="prose">
+    <p class="spec">I have a soft spot for <a href="#memory">company memory</a>.</p>
     <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">I work in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
-  <a class="video" href="${YT}" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel on second brains with Swann Le Vigouroux, in French, October 2026"><span>Panel on second brains, in French, October 2026</span></a>
+  <a class="video" href="${YT}" hreflang="fr"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel, second brain vs company memory, with Swann Le Vigouroux, in French, October 2026"><span>Panel: second brain vs company memory, in French, October 2026</span></a>
 </section>
 
 <section>
@@ -113,11 +115,11 @@ export const home = {
   },
 };
 
-const job = (when, title, where, items) => `<li><span class="when">${when}</span><div><h3>${title}</h3><p class="where">${where}</p>${items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : ''}</div></li>`;
+const job = (when, title, where, items, id) => `<li${id ? ` id="${id}"` : ''}><span class="when">${when}</span><div><h3>${title}</h3><p class="where">${where}</p>${items.length ? `<ul>${items.map(i => `<li>${i}</li>`).join('')}</ul>` : ''}</div></li>`;
 
 const parts_fr = root => ({ exp: `<ol class="path">
-${job('Depuis 01/2026', 'Freelance, lead technique', 'Deux grandes entreprises, dont un groupe international', ['Lead technique d’une plateforme internationale, déjà en production.', 'App mobile, web et architecture, écrites avec 9 agents IA.'])}
-${job('2026', 'Mémoire d’entreprise', 'Du grand groupe à la petite structure', ['Une base de connaissances par projet, lue par l’équipe et par ses agents IA.', 'Ce qui est confidentiel reste à part, avec ses propres accès.', 'Commencée sur un projet, utilisée aujourd’hui par plusieurs équipes.'])}
+${job('Depuis 01/2026', 'Freelance, lead technique', 'Deux grandes entreprises, dont un groupe international', ['Lead technique d’une plateforme internationale, déjà en production.', 'App mobile, web et architecture, écrites avec 9 agents IA.', 'Sur chaque projet, une mémoire partagée par l’équipe et ses agents IA, qui vient enrichir la <a href="#memoire">mémoire de l’entreprise</a>.'])}
+${job('2026', 'Mémoire d’entreprise', 'Dans tous mes projets de 2026, du grand groupe à la petite structure', ['Une base de connaissances par projet, lue par l’équipe et par ses agents IA.', 'Ce qui est confidentiel reste à part, avec ses propres accès.', 'Commencée sur un projet, utilisée aujourd’hui par plusieurs équipes.'], 'memoire')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Équipe passée de 8 à 15 ingénieurs, répartis en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
 ${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
@@ -125,14 +127,14 @@ ${job('02/2016 - 10/2018', 'CMA CGM, lead développeur', 'Transport maritime, Ma
 ${job('06/2015 - 07/2016', 'Freelance, développeur web', 'Toronto', ['Application mobile de courses avec calcul de parcours en magasin.', 'Réseau social pour sportifs.'])}
 ${job('10/2012 - 06/2015', 'Union Advertising, lead web puis creative technologist', 'Agence créative, Toronto', ['Lead technique de shoppersdrugmart.ca, portail d’une grande chaîne de pharmacies canadienne, avec 3 développeurs.', 'Installations interactives : WebGL, Three.js, Arduino, laser.'])}
 ${job('10/2009 - 07/2012', 'Anyware Video, ingénieur logiciel', 'Télévision, Marseille', ['Moteur graphique et incrustation vidéo en direct, en C++ et .Net.', 'Installation chez TF1, AB Productions, LCP et Gameone.'])}
-</ol>`, tools: `<p>IA : Claude Code, orchestration multi-agents, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>`, edu: `<p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>C’est un ingénieur logiciel compétent, surtout sur les technologies web, avec une forte capacité à diriger. C’est quelqu’un d’innovant, qui améliore nos projets en continu et fait grandir toute son équipe.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
+</ol>`, tools: `<p>IA : Claude Code, mémoire d’entreprise, orchestration multi-agents, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>`, edu: `<p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>C’est un ingénieur logiciel compétent, surtout sur les technologies web, avec une forte capacité à diriger. C’est quelqu’un d’innovant, qui améliore nos projets en continu et fait grandir toute son équipe.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
 <div class="recos">
 ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
 </div>
 <p class="small">Traduit de l’anglais. <a href="${root}en/index.html#recommendations">Lire les textes affichés en anglais</a></p>` });
 const parts_en = root => ({ exp: `<ol class="path">
-${job('Since 01/2026', 'Freelance, tech lead', 'Two large companies, one of them an international group', ['Tech lead of an international platform, already in production.', 'Mobile app, web app and architecture, written with 9 AI agents.'])}
-${job('2026', 'Company memory', 'From large groups to small organisations', ['One knowledge base per project, read by the team and by its AI agents.', 'Confidential content is kept apart, with its own access rights.', 'Started on one project, now used by several teams.'])}
+${job('Since 01/2026', 'Freelance, tech lead', 'Two large companies, one of them an international group', ['Tech lead of an international platform, already in production.', 'Mobile app, web app and architecture, written with 9 AI agents.', 'On every project, a memory shared by the team and its AI agents, feeding into the <a href="#memory">company’s memory</a>.'])}
+${job('2026', 'Company memory', 'In all my 2026 projects, from large groups to small organisations', ['One knowledge base per project, read by the team and by its AI agents.', 'Confidential content is kept apart, with its own access rights.', 'Started on one project, now used by several teams.'], 'memory')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Team grew from 8 to 15 engineers, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
 ${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
@@ -140,7 +142,7 @@ ${job('02/2016 - 10/2018', 'CMA CGM, lead developer', 'Shipping, Marseille', ['P
 ${job('06/2015 - 07/2016', 'Freelance web developer', 'Toronto', ['Mobile shopping app with in-store route finding.', 'Social network for athletes.'])}
 ${job('10/2012 - 06/2015', 'Union Advertising, lead web developer then creative technologist', 'Creative agency, Toronto', ['Technical lead of shoppersdrugmart.ca, the portal of a major Canadian pharmacy chain, with 3 developers.', 'Interactive installations: WebGL, Three.js, Arduino, laser.'])}
 ${job('10/2009 - 07/2012', 'Anyware Video, software engineer', 'Television, Marseille', ['Live graphics engine and video overlay in C++ and .Net.', 'On-site deployments at TF1, AB Productions, LCP and Gameone.'])}
-</ol>`, tools: `<p>AI: Claude Code, multi-agent orchestration, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>`, edu: `<p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>He is a skilled software engineer, especially with web technologies, with a strong leading capacity. As an innovative person, Swann continuously improves our projects and makes his whole team grow.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
+</ol>`, tools: `<p>AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>`, edu: `<p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>`, recos: `<figure class="lead"><blockquote><p>He is a skilled software engineer, especially with web technologies, with a strong leading capacity. As an innovative person, Swann continuously improves our projects and makes his whole team grow.</p></blockquote><figcaption>Nicolas Benhamou, <span>Solutions Architect @ Anthropic</span></figcaption></figure>
 <div class="recos">
 ${recos.map(([n, r, q]) => recoItem(q, n, r)).join('\n')}
 </div>` });
@@ -156,7 +158,7 @@ export const cv = {
 <h2>Expérience</h2>
 ${parts_fr(root).exp}
 <h2>Outils</h2>
-<p>IA : Claude Code, orchestration multi-agents, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
+<p>IA : Claude Code, mémoire d’entreprise, orchestration multi-agents, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
 <h2>Formation</h2>
 <p>Master d’informatique, Aix-Marseille Université, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>
 <div class="screen">
@@ -174,7 +176,7 @@ ${parts_fr(root).recos}
 <h2>Experience</h2>
 ${parts_en(root).exp}
 <h2>Tools</h2>
-<p>AI: Claude Code, multi-agent orchestration, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
+<p>AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
 <h2>Education</h2>
 <p>Master’s degree in Computer Science, Aix-Marseille University, 2009. Professional Scrum Master I, Scrum.org, 2017.</p>
 <div class="screen">

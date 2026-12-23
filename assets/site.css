@@ -24,10 +24,6 @@ a:hover{text-decoration-thickness:2px}
 .langs>*{padding:.15rem .7rem}
 .langs [aria-current]{background:var(--ink);color:var(--bg)}
 .langs a{color:var(--soft)}
-.suggest{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;margin-bottom:1.5rem;padding:.7rem 1rem;background:var(--tint);border-radius:.5rem;font-size:.9375rem}
-.suggest[hidden]{display:none}
-.suggest a{font-weight:600}
-.suggest button{margin-left:auto;background:none;border:0;color:var(--soft);font:inherit;font-size:1.25rem;line-height:1;cursor:pointer;padding:.2rem .4rem}
 
 section{display:grid;grid-template-columns:11rem minmax(0,1fr);column-gap:2.5rem;padding:3.5rem 0;border-top:1px solid var(--line)}
 section>*{grid-column:2}
@@ -46,6 +42,7 @@ h3{font-size:1.1875rem;line-height:1.35;font-weight:700}
 .intro{grid-template-columns:11rem minmax(0,1fr) 20rem;align-items:start}
 .intro>h1,.intro>.prose{grid-column:2}
 .lang{font-weight:600}
+.spec{font-size:1.1875rem;font-weight:600}
 .video{position:relative;display:block;grid-column:3;grid-row:1/span 2;color:var(--soft);font-size:.9375rem;text-decoration:none}
 .video:hover{text-decoration:underline}
 .video img{width:100%;border-radius:4px;margin-bottom:.5rem}
