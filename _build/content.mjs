@@ -239,7 +239,7 @@ export const tech = {
     description: 'Comment je travaille avec des agents de code sur des projets d’équipe : qui fait quoi, qui relit, ce que les agents savent du projet.',
     body: root => `
 <h1>Des agents de code dans une équipe de développement</h1>
-<p>Je travaille tous les jours avec des agents de code, sur des projets d’équipe : des agents écrivent, relisent et testent, et un humain relit toujours avant de merger.</p>
+<p>Je travaille tous les jours avec des agents de code, sur des projets d’équipe : des agents écrivent, relisent et testent.</p>
 <h2>Comment j’y suis venu</h2>
 <p>En 2025 j’étais CTO de Comet. En 2026 je suis revenu au développement, ${at(316, 'sur un projet qui partait de zéro')}, pour voir jusqu’où on peut aller avec l’IA. J’ai écrit avec des agents l’app mobile, le web et l’architecture.</p>
 <h2>Qui fait quoi</h2>
@@ -256,7 +256,7 @@ ${mail}`,
     description: 'How I work with coding agents on team projects: who does what, who reviews, and what the agents know about the project.',
     body: root => `
 <h1>Coding agents in a development team</h1>
-<p>I work with coding agents every day, on team projects: agents write, review and test, and a human always reviews before merging.</p>
+<p>I work with coding agents every day, on team projects: agents write, review and test.</p>
 <h2>How I got there</h2>
 <p>In 2025 I was CTO of Comet. In 2026 I went back to development, ${at(316, 'on a project starting from scratch', 'en')}, to see how far AI could go. I wrote the mobile app, the web app and the architecture with agents.</p>
 <h2>Who does what</h2>
