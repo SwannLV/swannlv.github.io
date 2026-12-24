@@ -201,13 +201,13 @@ export const memory = {
 <p>Des fichiers texte et des pages HTML, dans un dépôt git. Je veux voir tout ce que l’IA garde en mémoire, sans fichier caché. ${at(414, 'Pour moi, la mémoire est devenue plus importante que le code')}.</p>
 <p>J’y mets ce que j’entends en réunion et ce qui passe sur Slack, dès que ça concerne le projet. Quand un client pose une question, je n’ai pas à tout réexpliquer à l’IA.</p>
 <h2>Je garde le fichier d’origine</h2>
-<p>L’analyse que l’IA tire d’un document prend des raccourcis, et elle peut devenir fausse plus tard. Je garde donc aussi le document. Quand un nouveau modèle sort, je lui fais refaire les analyses. À la table ronde d’octobre 2026, ${at(891, 'les deux autres intervenants faisaient l’inverse')}.</p>
+<p>L’analyse que l’IA tire d’un document prend des raccourcis, et elle peut devenir fausse plus tard. Je garde donc aussi le document. Quand un nouveau modèle sort, je lui fais refaire les analyses. À la table ronde du Commit, à Aix-en-Provence, ${at(891, 'on n’était pas d’accord là-dessus')} : les deux autres intervenants gardent le résultat et laissent partir le document.</p>
 <h2>Le rangement</h2>
 <p>Une IA dont le contexte est trop chargé devient plus bête. Tout est rangé pour qu’elle aille chercher seulement ce qu’il lui faut. Une fois par mois, je lance ${at(1066, 'une commande que j’ai appelée Dream')} : elle liste ce qui est vieux et me demande quoi archiver.</p>
 <h2>Second cerveau ou mémoire d’entreprise</h2>
 <p>J’ai aussi un second cerveau personnel, et je sépare bien les deux. Celui d’un projet est fait pour que tout le monde puisse s’en servir et l’améliorer. Ce qui est confidentiel reste à part, avec ses propres accès. J’ai commencé sur un projet, plusieurs équipes s’en servent aujourd’hui.</p>
 <h2>Par où commencer</h2>
-<p>Par ${at(1746, 'couper la mémoire automatique de Claude')}. Il y note des choses qu’il suppose, on ne les voit pas, et ça s’éloigne peu à peu de la réalité.</p>
+<p>Je commencerais par ${at(1746, 'couper la mémoire automatique de Claude')}. Il y note des choses qu’il suppose, on ne les voit pas, et ça s’éloigne peu à peu de la réalité.</p>
 <p>Voir aussi : <a href="${root}equipes-tech.html">les agents de code dans une équipe</a>.</p>
 ${mail}`,
   },
@@ -221,13 +221,13 @@ ${mail}`,
 <p>Text files and HTML pages, in a git repository. I want to see everything the AI keeps in memory, with no hidden files. ${at(414, 'To me, the memory now matters more than the code', 'en')}.</p>
 <p>I put in what I hear in meetings and what goes through Slack, as soon as it concerns the project. When a client asks a question, I don’t have to explain everything to the AI again.</p>
 <h2>I keep the original file</h2>
-<p>The analysis an AI draws from a document takes shortcuts, and it can become wrong later. So I keep the document too. When a new model comes out, I have it redo the analyses. At the October 2026 panel, ${at(891, 'the other two speakers did the opposite', 'en')}.</p>
+<p>The analysis an AI draws from a document takes shortcuts, and it can become wrong later. So I keep the document too. When a new model comes out, I have it redo the analyses. At the Commit panel in Aix-en-Provence, ${at(891, 'we disagreed on this', 'en')}: the other two speakers keep the result and let the document go.</p>
 <h2>Keeping it tidy</h2>
 <p>An AI with too much in its context gets dumber. Everything is filed so that it fetches only what it needs. Once a month I run ${at(1066, 'a command I named Dream', 'en')}: it lists what is old and asks me what to archive.</p>
 <h2>Second brain or company memory</h2>
 <p>I also have a personal second brain, and I keep the two well apart. A project’s memory is made for everyone to use and improve. Confidential content is kept apart, with its own access rights. I started on one project, and several teams use it today.</p>
 <h2>Where to start</h2>
-<p>By ${at(1746, 'turning off Claude’s automatic memory', 'en')}. It writes down things it assumes, you don’t see them, and it slowly drifts away from reality.</p>
+<p>I would start by ${at(1746, 'turning off Claude’s automatic memory', 'en')}. It writes down things it assumes, you don’t see them, and it slowly drifts away from reality.</p>
 <p>The video is in French. See also: <a href="${root}en/equipes-tech.html">coding agents in a team</a>.</p>
 ${mail}`,
   },
@@ -241,14 +241,14 @@ export const tech = {
 <h1>Des agents de code dans une équipe de développement</h1>
 <p>Je travaille tous les jours avec des agents de code, sur des projets d’équipe. Un humain relit toujours avant de merger.</p>
 <h2>Comment j’y suis venu</h2>
-<p>En 2025 j’étais CTO de Comet. En 2026 je suis revenu au développement, ${at(316, 'sur un projet qui partait de zéro')}, pour voir jusqu’où on peut aller avec l’IA. J’ai écrit avec des agents l’app mobile, le web et l’architecture. Aujourd’hui je suis lead technique d’une plateforme internationale, déjà en production.</p>
+<p>En 2025 j’étais CTO de Comet. En 2026 je suis revenu au développement, ${at(316, 'sur un projet qui partait de zéro')}, pour voir jusqu’où on peut aller avec l’IA. J’ai écrit avec des agents l’app mobile, le web et l’architecture. Aujourd’hui je suis lead technique d’une plateforme internationale.</p>
 <h2>Qui fait quoi</h2>
-<p>Chaque agent a un rôle. Certains développent, un autre s’occupe de l’architecture, d’autres relisent ou testent, et il y en a un dont le travail est de casser ce que les autres ont fait. Je suis responsable du résultat, donc je demande à l’IA de ${at(703, 'm’expliquer comment elle y arrive')}.</p>
+<p>L’agent qui écrit le code n’est pas celui qui le relit. Un autre s’occupe de l’architecture, et il y en a un dont le travail est de casser ce que les autres ont fait. Je suis responsable du résultat, donc je demande à l’IA de ${at(703, 'm’expliquer comment elle y arrive')}.</p>
 <h2>Ce que les agents savent du projet</h2>
 <p>Ils lisent la même base de connaissances que l’équipe. C’est ce que j’appelle la <a href="${root}memoire-entreprise.html">mémoire d’entreprise</a>.</p>
 <h2>Avec une équipe</h2>
 <p>Souvent les licences sont payées, certains s’en servent beaucoup et d’autres pas du tout. On regarde où le travail bloque, puis on s’y met ensemble sur un vrai projet.</p>
-<p>J’ai été engineering manager pendant trois ans, avec une équipe passée de 8 à 15 ingénieurs. J’écrivais en novembre sur LinkedIn : « Chaque ingénieur est maintenant un manager. »</p>
+<p>J’ai été engineering manager pendant trois ans, avec une équipe passée de 8 à 15 ingénieurs.</p>
 ${mail}`,
   },
   en: {
@@ -258,14 +258,14 @@ ${mail}`,
 <h1>Coding agents in a development team</h1>
 <p>I work with coding agents every day, on team projects. A human always reviews before merging.</p>
 <h2>How I got there</h2>
-<p>In 2025 I was CTO of Comet. In 2026 I went back to development, ${at(316, 'on a project starting from scratch', 'en')}, to see how far AI could go. I wrote the mobile app, the web app and the architecture with agents. Today I’m tech lead of an international platform, already in production.</p>
+<p>In 2025 I was CTO of Comet. In 2026 I went back to development, ${at(316, 'on a project starting from scratch', 'en')}, to see how far AI could go. I wrote the mobile app, the web app and the architecture with agents. Today I’m tech lead of an international platform.</p>
 <h2>Who does what</h2>
-<p>Each agent has a role. Some write code, one looks after the architecture, others review or test, and one has the job of breaking what the others made. I’m responsible for the result, so I ask the AI to ${at(703, 'explain how it got there', 'en')}.</p>
+<p>The agent that writes the code is not the one that reviews it. Another looks after the architecture, and one has the job of breaking what the others made. I’m responsible for the result, so I ask the AI to ${at(703, 'explain how it got there', 'en')}.</p>
 <h2>What the agents know about the project</h2>
 <p>They read the same knowledge base as the team. That’s what I call <a href="${root}en/memoire-entreprise.html">company memory</a>.</p>
 <h2>With a team</h2>
 <p>Often the licences are paid for, some people use them a lot and others not at all. We look at where the work gets stuck, then get to it together on a real project.</p>
-<p>I was an engineering manager for three years, with a team that grew from 8 to 15 engineers. In November I wrote on LinkedIn, in French: “Every engineer is now a manager.”</p>
+<p>I was an engineering manager for three years, with a team that grew from 8 to 15 engineers.</p>
 <p>The video is in French.</p>
 ${mail}`,
   },
@@ -276,15 +276,14 @@ export const owners = {
     title: 'CTO à temps partagé pour PME | Swann Le Vigouroux',
     description: 'Ce que fait un CTO à temps partagé dans une entreprise sans directeur technique, et ce que j’ai fait comme CTO.',
     body: root => `
-<h1>Un CTO à temps partagé, quand l’entreprise n’en a pas</h1>
-<p>Un CTO à temps partagé s’occupe des décisions techniques d’une entreprise qui n’a pas de directeur technique. Un devis difficile à juger, un prestataire en retard, de l’IA qu’on vous propose sans que vous sachiez à quoi elle servirait.</p>
-<h2>Ce que j’ai fait comme CTO</h2>
-<p>J’ai été CTO de Comet en 2025, à plein temps, avec 9 ingénieurs. J’y étais entré comme développeur en 2018.</p>
-<p>On a remplacé des fonctions courantes de l’ancien système par des outils SaaS.</p>
-<p>On a construit un moteur de matching avec de l’IA générative. Un portfolio prenait 78 minutes, il en prend 12.</p>
-<p>On a passé l’évaluation de sécurité CyberVadis, que regardent les clients grands comptes.</p>
-<h2>Dans une petite structure</h2>
-<p>En 2026 j’ai mis en place une <a href="${root}memoire-entreprise.html">mémoire d’entreprise</a> dans tous mes projets, du grand groupe à la petite structure : une base de connaissances que l’équipe lit et garde.</p>
+<h1>Un CTO à temps partagé dans une PME</h1>
+<p>Un CTO à temps partagé s’occupe des décisions techniques d’une entreprise qui n’a pas de directeur technique, sans y être tous les jours. Il lit les devis, suit les prestataires et dit si l’IA qu’on propose à l’entreprise lui servirait.</p>
+<h2>Construire ou acheter</h2>
+<p>J’ai été CTO de Comet en 2025, à plein temps. Comet met en relation des freelances et des entreprises. On a construit nous-mêmes le moteur de matching, avec de l’IA générative. Les fonctions courantes de l’ancien système, on les a passées sur des outils SaaS.</p>
+<h2>L’équipe et la sécurité</h2>
+<p>Je dirigeais 9 ingénieurs : 7 développeurs, 1 data engineer et 1 QA. Pour les clients grands comptes, on a passé l’évaluation de sécurité CyberVadis.</p>
+<h2>Ce qui reste dans l’entreprise</h2>
+<p>Un CTO à temps partagé n’est pas là tous les jours, donc ce qu’il sait doit être écrit. Je le fais dans une <a href="${root}memoire-entreprise.html">mémoire d’entreprise</a>, dans des grands groupes comme dans une petite structure.</p>
 <p>Avant Comet, j’ai travaillé pour CMA CGM, une agence à Toronto et la télévision. Je travaille en français et en anglais.</p>
 ${mail}`,
   },
@@ -292,15 +291,14 @@ ${mail}`,
     title: 'Fractional CTO for small companies | Swann Le Vigouroux',
     description: 'What a fractional CTO does in a company that has no technical director, and what I did as a CTO.',
     body: root => `
-<h1>A fractional CTO, when the company has none</h1>
-<p>A fractional CTO looks after the technical decisions of a company that has no technical director. A quote that’s hard to judge, a supplier running late, AI people offer you without you knowing what it would do.</p>
-<h2>What I did as a CTO</h2>
-<p>I was CTO of Comet in 2025, full time, with 9 engineers. I had joined as a developer in 2018.</p>
-<p>We replaced common features of the legacy system with SaaS tools.</p>
-<p>We built a matching engine with generative AI. A portfolio used to take 78 minutes, it now takes 12.</p>
-<p>We went through the CyberVadis security assessment, which enterprise clients look at.</p>
-<h2>In a small organisation</h2>
-<p>In 2026 I set up a <a href="${root}en/memoire-entreprise.html">company memory</a> in all my projects, from large groups to small organisations: a knowledge base the team reads and keeps.</p>
+<h1>A fractional CTO in a small company</h1>
+<p>A fractional CTO looks after the technical decisions of a company that has no technical director, without being there every day. They read the quotes, follow the suppliers and say whether the AI offered to the company would be of use.</p>
+<h2>Build or buy</h2>
+<p>I was CTO of Comet in 2025, full time. Comet connects freelancers and companies. We built the matching engine ourselves, with generative AI. The common features of the legacy system, we moved to SaaS tools.</p>
+<h2>The team and security</h2>
+<p>I led 9 engineers: 7 developers, 1 data engineer and 1 QA. For enterprise clients, we went through the CyberVadis security assessment.</p>
+<h2>What stays in the company</h2>
+<p>A fractional CTO isn’t there every day, so what they know has to be written down. I do that in a <a href="${root}en/memoire-entreprise.html">company memory</a>, in large groups as well as in a small organisation.</p>
 <p>Before Comet, I worked for CMA CGM, an agency in Toronto and in television. I work in French and in English.</p>
 ${mail}`,
   },
