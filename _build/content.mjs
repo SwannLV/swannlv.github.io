@@ -198,14 +198,14 @@ export const memory = {
 <h1>La mémoire d’entreprise, pour une équipe et ses agents IA</h1>
 <p>Une mémoire d’entreprise, c’est une base de connaissances par projet, lue par l’équipe et par ses agents IA. J’ai commencé la première en février 2026, et j’en ai une sur chacun de mes projets.</p>
 <h2>Ce qu’il y a dedans</h2>
-<p>Des fichiers texte et des pages HTML, dans un dépôt git. Je veux voir tout ce que l’IA garde en mémoire, sans fichier caché. J’ai dit à une table ronde que ${at(414, 'la mémoire est devenue plus importante que le code')}.</p>
+<p>Des fichiers texte et des pages HTML, dans un dépôt git. Je veux voir tout ce que l’IA garde en mémoire, sans fichier caché.</p>
 <p>J’y mets ce que j’entends en réunion et ce qui passe sur Slack, dès que ça concerne le projet. Quand un client pose une question, je n’ai pas à tout réexpliquer à l’IA.</p>
 <h2>Je garde le fichier d’origine</h2>
 <p>L’analyse que l’IA tire d’un document prend des raccourcis, et elle peut devenir fausse plus tard. Je garde donc aussi le document. Quand un nouveau modèle sort, je lui fais refaire les analyses. À la table ronde du Commit, à Aix-en-Provence, ${at(891, 'on n’était pas d’accord là-dessus')} : les deux autres intervenants gardent le résultat et laissent partir le document.</p>
 <h2>Le rangement</h2>
-<p>Une IA dont le contexte est trop chargé devient plus bête. Tout est rangé pour qu’elle aille chercher seulement ce qu’il lui faut. Ça s’appelle le context engineering. Une fois par mois, je lance ${at(1066, 'une commande que j’ai appelée Dream')} : elle liste ce qui est vieux et me demande quoi archiver.</p>
+<p>Une IA dont le contexte est trop chargé devient plus bête. Tout est rangé pour qu’elle aille chercher seulement ce qu’il lui faut. Une fois par mois, je lance ${at(1066, 'une commande que j’ai appelée Dream')} : elle liste ce qui est vieux et me demande quoi archiver.</p>
 <h2>Second cerveau ou mémoire d’entreprise</h2>
-<p>J’ai aussi un second cerveau personnel, et je sépare bien les deux. Celui d’un projet est fait pour que tout le monde puisse s’en servir et l’améliorer. Ce qui est confidentiel reste à part, avec ses propres accès. J’ai commencé sur un projet, plusieurs équipes s’en servent aujourd’hui.</p>
+<p>J’ai aussi un second cerveau personnel, et je sépare bien les deux. Celui d’un projet est fait pour que tout le monde puisse s’en servir et l’améliorer. Ce qui est confidentiel reste à part, avec ses propres accès.</p>
 <h2>Par où commencer</h2>
 <p>Je commencerais par ${at(1746, 'couper la mémoire automatique de Claude')}. Il y note des choses qu’il suppose, on ne les voit pas, et ça s’éloigne peu à peu de la réalité.</p>
 <p>Voir aussi : <a href="${root}equipes-tech.html">les agents de code dans une équipe</a>.</p>
@@ -218,14 +218,14 @@ ${mail}`,
 <h1>Company memory, for a team and its AI agents</h1>
 <p>A company memory is one knowledge base per project, read by the team and by its AI agents. I started the first one in February 2026, and I have one on each of my projects.</p>
 <h2>What goes in it</h2>
-<p>Text files and HTML pages, in a git repository. I want to see everything the AI keeps in memory, with no hidden files. I said at a panel that ${at(414, 'the memory now matters more than the code', 'en')}.</p>
+<p>Text files and HTML pages, in a git repository. I want to see everything the AI keeps in memory, with no hidden files.</p>
 <p>I put in what I hear in meetings and what goes through Slack, as soon as it concerns the project. When a client asks a question, I don’t have to explain everything to the AI again.</p>
 <h2>I keep the original file</h2>
 <p>The analysis an AI draws from a document takes shortcuts, and it can become wrong later. So I keep the document too. When a new model comes out, I have it redo the analyses. At the Commit panel in Aix-en-Provence, ${at(891, 'we disagreed on this', 'en')}: the other two speakers keep the result and let the document go.</p>
 <h2>Keeping it tidy</h2>
-<p>An AI with too much in its context gets dumber. Everything is filed so that it fetches only what it needs. This is called context engineering. Once a month I run ${at(1066, 'a command I named Dream', 'en')}: it lists what is old and asks me what to archive.</p>
+<p>An AI with too much in its context gets dumber. Everything is filed so that it fetches only what it needs. Once a month I run ${at(1066, 'a command I named Dream', 'en')}: it lists what is old and asks me what to archive.</p>
 <h2>Second brain or company memory</h2>
-<p>I also have a personal second brain, and I keep the two well apart. A project’s memory is made for everyone to use and improve. Confidential content is kept apart, with its own access rights. I started on one project, and several teams use it today.</p>
+<p>I also have a personal second brain, and I keep the two well apart. A project’s memory is made for everyone to use and improve. Confidential content is kept apart, with its own access rights.</p>
 <h2>Where to start</h2>
 <p>I would start by ${at(1746, 'turning off Claude’s automatic memory', 'en')}. It writes down things it assumes, you don’t see them, and it slowly drifts away from reality.</p>
 <p>The video is in French. See also: <a href="${root}en/equipes-tech.html">coding agents in a team</a>.</p>
@@ -239,15 +239,15 @@ export const tech = {
     description: 'Comment je travaille avec des agents de code sur des projets d’équipe : qui fait quoi, qui relit, ce que les agents savent du projet.',
     body: root => `
 <h1>Des agents de code dans une équipe de développement</h1>
-<p>Je travaille tous les jours avec des agents de code, sur des projets d’équipe : des agents écrivent, relisent et testent, et un humain relit toujours avant de merger. On appelle ça l’IA agentique.</p>
+<p>Je travaille tous les jours avec des agents de code, sur des projets d’équipe : des agents écrivent, relisent et testent, et un humain relit toujours avant de merger.</p>
 <h2>Comment j’y suis venu</h2>
-<p>En 2025 j’étais CTO de Comet. En 2026 je suis revenu au développement, ${at(316, 'sur un projet qui partait de zéro')}, pour voir jusqu’où on peut aller avec l’IA. J’ai écrit avec des agents l’app mobile, le web et l’architecture. Aujourd’hui je suis lead technique d’une plateforme internationale.</p>
+<p>En 2025 j’étais CTO de Comet. En 2026 je suis revenu au développement, ${at(316, 'sur un projet qui partait de zéro')}, pour voir jusqu’où on peut aller avec l’IA. J’ai écrit avec des agents l’app mobile, le web et l’architecture.</p>
 <h2>Qui fait quoi</h2>
 <p>L’agent qui écrit le code n’est pas celui qui le relit. Un autre s’occupe de l’architecture, et il y en a un dont le travail est de casser ce que les autres ont fait. Je suis responsable du résultat, donc je demande à l’IA de ${at(703, 'm’expliquer comment elle y arrive')}.</p>
 <h2>Ce que les agents savent du projet</h2>
 <p>Ils lisent la même base de connaissances que l’équipe. C’est ce que j’appelle la <a href="${root}memoire-entreprise.html">mémoire d’entreprise</a>.</p>
 <h2>Avec une équipe</h2>
-<p>Souvent les licences sont payées, certains s’en servent beaucoup et d’autres pas du tout. On regarde où le travail bloque, puis on s’y met ensemble sur un vrai projet.</p>
+<p>Souvent les licences sont payées, certains s’en servent beaucoup et d’autres pas du tout.</p>
 <p>J’ai été engineering manager pendant trois ans, avec une équipe passée de 8 à 15 ingénieurs.</p>
 ${mail}`,
   },
@@ -256,15 +256,15 @@ ${mail}`,
     description: 'How I work with coding agents on team projects: who does what, who reviews, and what the agents know about the project.',
     body: root => `
 <h1>Coding agents in a development team</h1>
-<p>I work with coding agents every day, on team projects: agents write, review and test, and a human always reviews before merging. This is called agentic AI.</p>
+<p>I work with coding agents every day, on team projects: agents write, review and test, and a human always reviews before merging.</p>
 <h2>How I got there</h2>
-<p>In 2025 I was CTO of Comet. In 2026 I went back to development, ${at(316, 'on a project starting from scratch', 'en')}, to see how far AI could go. I wrote the mobile app, the web app and the architecture with agents. Today I’m tech lead of an international platform.</p>
+<p>In 2025 I was CTO of Comet. In 2026 I went back to development, ${at(316, 'on a project starting from scratch', 'en')}, to see how far AI could go. I wrote the mobile app, the web app and the architecture with agents.</p>
 <h2>Who does what</h2>
 <p>The agent that writes the code is not the one that reviews it. Another looks after the architecture, and one has the job of breaking what the others made. I’m responsible for the result, so I ask the AI to ${at(703, 'explain how it got there', 'en')}.</p>
 <h2>What the agents know about the project</h2>
 <p>They read the same knowledge base as the team. That’s what I call <a href="${root}en/memoire-entreprise.html">company memory</a>.</p>
 <h2>With a team</h2>
-<p>Often the licences are paid for, some people use them a lot and others not at all. We look at where the work gets stuck, then get to it together on a real project.</p>
+<p>Often the licences are paid for, some people use them a lot and others not at all.</p>
 <p>I was an engineering manager for three years, with a team that grew from 8 to 15 engineers.</p>
 <p>The video is in French.</p>
 ${mail}`,
