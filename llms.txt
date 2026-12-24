@@ -16,7 +16,7 @@
 - 2016-2018: CMA CGM, lead developer, worldwide booking platform.
 - 2012-2016: Toronto, creative agency and freelance web development.
 - 2009-2012: live TV graphics engine in C++.
-- AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLM in production, business workflow automation.
+- Agentic AI: Claude Code, multi-agent orchestration, context engineering, MCP, company memory, RAG pipelines, LLM in production, business workflow automation.
 - Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
 - Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
 

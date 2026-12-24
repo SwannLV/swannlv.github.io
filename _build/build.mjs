@@ -89,8 +89,8 @@ function person(lang) {
     sameAs: ['https://www.linkedin.com/in/swannlv'],
     knowsLanguage: ['fr', 'en'],
     knowsAbout: en
-      ? ['Company memory', 'Claude Code', 'Multi-agent orchestration', 'RAG pipelines', 'LLMs in production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform']
-      : ['Mémoire d’entreprise', 'Claude Code', 'Orchestration multi-agents', 'Pipelines RAG', 'LLM en production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform'],
+      ? ['Agentic AI', 'Company memory', 'Claude Code', 'Context engineering', 'MCP', 'Multi-agent orchestration', 'RAG pipelines', 'LLMs in production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform']
+      : ['IA agentique', 'Mémoire d’entreprise', 'Claude Code', 'Context engineering', 'MCP', 'Orchestration multi-agents', 'Pipelines RAG', 'LLM en production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform'],
     alumniOf: { '@type': 'CollegeOrUniversity', name: en ? 'Aix-Marseille University' : 'Aix-Marseille Université' },
     hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Professional Scrum Master I', recognizedBy: { '@type': 'Organization', name: 'Scrum.org' } },
     subjectOf: { '@type': 'VideoObject', name: en ? 'Panel: second brain vs company memory' : 'Table ronde : second brain vs mémoire d’entreprise', description: en ? 'Panel: second brain vs company memory, in French, October 2026' : 'Table ronde : second brain vs mémoire d’entreprise, octobre 2026', embedUrl: 'https://www.youtube.com/embed/6n2mw5JkKuE', url: 'https://www.youtube.com/watch?v=6n2mw5JkKuE', thumbnailUrl: SITE + 'assets/table-ronde.jpg', uploadDate: '2026-10-16T05:46:19-07:00' },
@@ -152,7 +152,7 @@ writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
 - 2016-2018: CMA CGM, lead developer, worldwide booking platform.
 - 2012-2016: Toronto, creative agency and freelance web development.
 - 2009-2012: live TV graphics engine in C++.
-- AI: Claude Code, company memory, multi-agent orchestration, RAG pipelines, LLM in production, business workflow automation.
+- Agentic AI: Claude Code, multi-agent orchestration, context engineering, MCP, company memory, RAG pipelines, LLM in production, business workflow automation.
 - Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
 - Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
 
