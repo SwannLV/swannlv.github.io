@@ -3,13 +3,13 @@ const YT = 'https://www.youtube.com/watch?v=6n2mw5JkKuE';
 export const ui = {
   fr: {
     skip: 'Aller au contenu', nav: 'Navigation', other: 'English', pdf: 'CV en PDF',
-    play: 'Versions ludiques', otherNotes: 'Autres notes',
+    play: 'Versions pas sérieuses', otherNotes: 'Autres notes',
     origin: 'Texte d’abord publié sur <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>, repris ici sans changement.',
     excerpt: 'Extrait d’un texte publié sur <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>.',
   },
   en: {
     skip: 'Skip to content', nav: 'Navigation', other: 'Français', pdf: 'CV as PDF',
-    play: 'Playful versions', otherNotes: 'Other notes',
+    play: 'Not-so-serious versions', otherNotes: 'Other notes',
     origin: 'First published in French on <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>. This is a translation.',
     excerpt: 'Extract from a text published in French on <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>, translated.',
   },
@@ -119,7 +119,7 @@ const job = (when, title, where, items, id) => `<li${id ? ` id="${id}"` : ''}><s
 
 const parts_fr = root => ({ exp: `<ol class="path">
 ${job('Depuis 01/2026', 'Freelance, lead technique', 'Deux grandes entreprises, dont un groupe international', ['Lead technique d’une plateforme internationale, déjà en production.', 'App mobile, web et architecture, écrites avec 9 agents IA.'])}
-${job('2026', 'Mémoire d’entreprise', 'Dans tous mes projets de 2026, du grand groupe à la petite structure', ['Une base de connaissances par projet, lue par l’équipe et par ses agents IA.', 'Ce qui est confidentiel reste à part, avec ses propres accès.', 'Commencée sur un projet, utilisée aujourd’hui par plusieurs équipes.'], 'memoire')}
+${job('2026', 'Mémoire d’entreprise', 'Dans tous mes projets de 2026, du grand groupe à la petite structure', ['Quatre projets, une quinzaine de personnes impliquées.', 'Une base de connaissances par projet, lue par l’équipe et par ses agents IA, avec une mémoire automatique.', 'Les quatre bases sont reliées entre elles : un début de mémoire d’entreprise.'], 'memoire')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Équipe passée de 8 à 15 ingénieurs, répartis en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
 ${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
@@ -134,7 +134,7 @@ ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
 <p class="small">Traduit de l’anglais. <a href="${root}en/index.html#recommendations">Lire les textes affichés en anglais</a></p>` });
 const parts_en = root => ({ exp: `<ol class="path">
 ${job('Since 01/2026', 'Freelance, tech lead', 'Two large companies, one of them an international group', ['Tech lead of an international platform, already in production.', 'Mobile app, web app and architecture, written with 9 AI agents.'])}
-${job('2026', 'Company memory', 'In all my 2026 projects, from large groups to small organisations', ['One knowledge base per project, read by the team and by its AI agents.', 'Confidential content is kept apart, with its own access rights.', 'Started on one project, now used by several teams.'], 'memory')}
+${job('2026', 'Company memory', 'In all my 2026 projects, from large groups to small organisations', ['Four projects, about fifteen people involved.', 'One knowledge base per project, read by the team and by its AI agents, with automatic memory.', 'The four are linked together: the start of a company memory.'], 'memory')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Team grew from 8 to 15 engineers, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
 ${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
