@@ -89,8 +89,8 @@ function person(lang) {
     sameAs: ['https://www.linkedin.com/in/swannlv'],
     knowsLanguage: ['fr', 'en'],
     knowsAbout: en
-      ? ['Agentic AI', 'Company memory', 'Claude Code', 'Context engineering', 'MCP', 'Multi-agent orchestration', 'RAG pipelines', 'LLMs in production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform']
-      : ['IA agentique', 'Mémoire d’entreprise', 'Claude Code', 'Context engineering', 'MCP', 'Orchestration multi-agents', 'Pipelines RAG', 'LLM en production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform'],
+      ? ['Agentic AI', 'Company memory', 'Claude Code', 'Spec-driven development', 'Context engineering', 'MCP', 'Multi-agent orchestration', 'RAG pipelines', 'LLMs in production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform']
+      : ['IA agentique', 'Mémoire d’entreprise', 'Claude Code', 'Spec-driven development', 'Context engineering', 'MCP', 'Orchestration multi-agents', 'Pipelines RAG', 'LLM en production', 'TypeScript', 'React', 'Vue.js', 'Flutter', 'Node.js', 'GraphQL', 'PostgreSQL', 'AWS serverless', 'Terraform'],
     alumniOf: { '@type': 'CollegeOrUniversity', name: en ? 'Aix-Marseille University' : 'Aix-Marseille Université' },
     hasCredential: { '@type': 'EducationalOccupationalCredential', name: 'Professional Scrum Master I', recognizedBy: { '@type': 'Organization', name: 'Scrum.org' } },
     subjectOf: { '@type': 'VideoObject', name: en ? 'Panel: second brain vs company memory' : 'Table ronde : second brain vs mémoire d’entreprise', description: en ? 'Panel: second brain vs company memory, in French, October 2026' : 'Table ronde : second brain vs mémoire d’entreprise, octobre 2026', embedUrl: 'https://www.youtube.com/embed/6n2mw5JkKuE', url: 'https://www.youtube.com/watch?v=6n2mw5JkKuE', thumbnailUrl: SITE + 'assets/table-ronde.jpg', uploadDate: '2026-10-16T05:46:19-07:00' },
@@ -152,7 +152,7 @@ writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
 - 2016-2018: CMA CGM, lead developer, worldwide booking platform.
 - 2012-2016: Toronto, creative agency and freelance web development.
 - 2009-2012: live TV graphics engine in C++.
-- Agentic AI: Claude Code, multi-agent orchestration, context engineering, MCP, company memory, RAG pipelines, LLM in production, business workflow automation.
+- Agentic AI: Claude Code, multi-agent orchestration, spec-driven development, context engineering, MCP, company memory, RAG pipelines, LLM in production, business workflow automation.
 - Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
 - Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
 
@@ -170,11 +170,11 @@ writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
 - [Accueil et expérience complète (français)](${SITE})
 - [CV](${SITE}en/cv.html)
 - [Company memory for AI agents](${SITE}en/memoire-entreprise.html): what goes in it, keeping the original files, monthly clean-up, where to start
-- [AI coding agents in a development team](${SITE}en/equipes-tech.html): roles of the agents, human review before merging
-- [Fractional CTO for small companies](${SITE}en/dirigeants.html): what he did as CTO of Comet
+- [AI coding agents in a development team](${SITE}en/equipes-tech.html): roles of the agents, what they know about the project
+- [Fractional CTO, Aix-Marseille, France](${SITE}en/dirigeants.html): what he did as CTO of Comet
 - [Mémoire d’entreprise pour les agents IA](${SITE}memoire-entreprise.html)
 - [Agents de code IA dans une équipe de développement](${SITE}equipes-tech.html)
-- [CTO à temps partagé pour PME](${SITE}dirigeants.html)
+- [CTO à temps partagé, Aix-Marseille](${SITE}dirigeants.html)
 - [CV as PDF, English](${SITE}swann-le-vigouroux-en.pdf)
 - [CV en PDF, français](${SITE}swann-le-vigouroux.pdf)
 

@@ -16,7 +16,7 @@
 - 2016-2018: CMA CGM, lead developer, worldwide booking platform.
 - 2012-2016: Toronto, creative agency and freelance web development.
 - 2009-2012: live TV graphics engine in C++.
-- Agentic AI: Claude Code, multi-agent orchestration, context engineering, MCP, company memory, RAG pipelines, LLM in production, business workflow automation.
+- Agentic AI: Claude Code, multi-agent orchestration, spec-driven development, context engineering, MCP, company memory, RAG pipelines, LLM in production, business workflow automation.
 - Development: TypeScript, React, Vue.js, Flutter, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.
 - Master's degree in computer science, Aix-Marseille Université, 2009. Professional Scrum Master I.
 
@@ -34,11 +34,11 @@
 - [Accueil et expérience complète (français)](https://swannlv.github.io/)
 - [CV](https://swannlv.github.io/en/cv.html)
 - [Company memory for AI agents](https://swannlv.github.io/en/memoire-entreprise.html): what goes in it, keeping the original files, monthly clean-up, where to start
-- [AI coding agents in a development team](https://swannlv.github.io/en/equipes-tech.html): roles of the agents, human review before merging
-- [Fractional CTO for small companies](https://swannlv.github.io/en/dirigeants.html): what he did as CTO of Comet
+- [AI coding agents in a development team](https://swannlv.github.io/en/equipes-tech.html): roles of the agents, what they know about the project
+- [Fractional CTO, Aix-Marseille, France](https://swannlv.github.io/en/dirigeants.html): what he did as CTO of Comet
 - [Mémoire d’entreprise pour les agents IA](https://swannlv.github.io/memoire-entreprise.html)
 - [Agents de code IA dans une équipe de développement](https://swannlv.github.io/equipes-tech.html)
-- [CTO à temps partagé pour PME](https://swannlv.github.io/dirigeants.html)
+- [CTO à temps partagé, Aix-Marseille](https://swannlv.github.io/dirigeants.html)
 - [CV as PDF, English](https://swannlv.github.io/swann-le-vigouroux-en.pdf)
 - [CV en PDF, français](https://swannlv.github.io/swann-le-vigouroux.pdf)
 
