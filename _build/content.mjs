@@ -43,15 +43,15 @@ const recoItem = (q, name, role, lang) => `<figure><blockquote${lang ? ` lang="$
 export const home = {
   fr: {
     title: 'Swann Le Vigouroux, ex-CTO freelance',
-    description: 'Développeur, chef d’équipe, CTO. 17 ans de tech. J’ai un faible pour la mémoire d’entreprise. Je peux vous aider.',
+    description: 'Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe. 17 ans de tech. Je peux vous aider.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
-  <h1>Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire.</h1>
+  <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
     <p class="spec">J’ai un faible pour la <a href="${root}memoire-entreprise.html">mémoire d’entreprise</a>.</p>
     <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
-    <p class="lang">Je travaille 100 % à distance, où que vous soyez, en français comme en anglais, après 3 ans à Toronto.</p>
+    <p class="lang">17 ans de tech. Je travaille 100 % à distance, où que vous soyez, en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
   <a class="video" href="${YT}"><span class="thumb"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Vidéo : table ronde, second brain vs mémoire d’entreprise, avec Swann Le Vigouroux, octobre 2026"></span><span>Table ronde : second brain vs mémoire d’entreprise, octobre 2026</span></a>
@@ -79,15 +79,15 @@ export const home = {
   },
   en: {
     title: 'Swann Le Vigouroux, freelance ex-CTO',
-    description: 'Developer, team lead, CTO. 17 years in tech. I have a soft spot for company memory. I can help.',
+    description: 'Former CTO, tech lead. I like building things, and I automate with AI agents, as a team. 17 years in tech. I can help.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
-  <h1>Developer, team lead, CTO. 17 years in tech. I like building things.</h1>
+  <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
     <p class="spec">I have a soft spot for <a href="${root}en/memoire-entreprise.html">company memory</a>.</p>
     <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
-    <p class="lang">I work fully remotely, wherever you are, in English as easily as in French, after 3 years in Toronto.</p>
+    <p class="lang">17 years in tech. I work fully remotely, wherever you are, in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
   </div>
   <a class="video" href="${YT}" hreflang="fr"><span class="thumb"><img src="${root}assets/table-ronde.jpg" width="640" height="360" alt="Video: panel, second brain vs company memory, with Swann Le Vigouroux, in French, October 2026"></span><span>Panel: second brain vs company memory, in French, October 2026</span></a>
@@ -153,7 +153,7 @@ export const cv = {
     description: 'Parcours complet : Comet, CMA CGM, Toronto, télévision. 17 ans de développement et de direction technique.',
     body: root => `
 <h1>Swann Le Vigouroux</h1>
-<p class="lede">Développeur, chef d’équipe, CTO. 17 ans de tech. J’aime construire. 100 % à distance. Français et anglais professionnel (3 ans à Toronto).</p>
+<p class="lede">Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe. 17 ans de tech. 100 % à distance. Français et anglais professionnel (3 ans à Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux.pdf">Télécharger en PDF</a></p>
 <h2>Expérience</h2>
 ${parts_fr(root).exp}
@@ -171,7 +171,7 @@ ${parts_fr(root).recos}
     description: 'Full background: Comet, CMA CGM, Toronto, television. 17 years of development and technical leadership.',
     body: root => `
 <h1>Swann Le Vigouroux</h1>
-<p class="lede">Developer, team lead, CTO. 17 years in tech. I like building things. Fully remote. English and French, both professional (3 years in Toronto).</p>
+<p class="lede">Former CTO, tech lead. I like building things, and I automate with AI agents, as a team. 17 years in tech. Fully remote. English and French, both professional (3 years in Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/en/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux-en.pdf">Download as PDF</a></p>
 <h2>Experience</h2>
 ${parts_en(root).exp}
