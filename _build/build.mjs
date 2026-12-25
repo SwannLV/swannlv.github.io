@@ -44,6 +44,7 @@ ${ld ? `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` : '
 <header class="top">
   <a class="name" href="${homeHref}">Swann Le Vigouroux</a>
   <nav aria-label="${t.nav}">
+    <a href="https://www.linkedin.com/in/swannlv">LinkedIn</a>
     <a href="${root}${lang === 'en' ? 'swann-le-vigouroux-en.pdf' : 'swann-le-vigouroux.pdf'}">PDF</a>
     <span class="langs">${lang === 'en'
       ? `<a href="${other}" hreflang="fr" lang="fr" aria-label="Version française">FR</a><span aria-current="page">EN</span>`
