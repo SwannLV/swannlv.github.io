@@ -35,10 +35,10 @@
 - [CV](https://swannlv.github.io/en/cv.html)
 - [Company memory for AI agents](https://swannlv.github.io/en/memoire-entreprise.html): what goes in it, keeping the original files, monthly clean-up, where to start
 - [AI coding agents in a development team](https://swannlv.github.io/en/equipes-tech.html): roles of the agents, what they know about the project
-- [Fractional CTO, Aix-Marseille, France](https://swannlv.github.io/en/dirigeants.html): what he did as CTO of Comet
+- [Fractional CTO, fully remote](https://swannlv.github.io/en/dirigeants.html): what he did as CTO of Comet
 - [Mémoire d’entreprise pour les agents IA](https://swannlv.github.io/memoire-entreprise.html)
 - [Agents de code IA dans une équipe de développement](https://swannlv.github.io/equipes-tech.html)
-- [CTO à temps partagé, Aix-Marseille](https://swannlv.github.io/dirigeants.html)
+- [CTO à temps partagé, à distance](https://swannlv.github.io/dirigeants.html)
 - [CV as PDF, English](https://swannlv.github.io/swann-le-vigouroux-en.pdf)
 - [CV en PDF, français](https://swannlv.github.io/swann-le-vigouroux.pdf)
 

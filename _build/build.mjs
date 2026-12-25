@@ -171,10 +171,10 @@ writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
 - [CV](${SITE}en/cv.html)
 - [Company memory for AI agents](${SITE}en/memoire-entreprise.html): what goes in it, keeping the original files, monthly clean-up, where to start
 - [AI coding agents in a development team](${SITE}en/equipes-tech.html): roles of the agents, what they know about the project
-- [Fractional CTO, Aix-Marseille, France](${SITE}en/dirigeants.html): what he did as CTO of Comet
+- [Fractional CTO, fully remote](${SITE}en/dirigeants.html): what he did as CTO of Comet
 - [Mémoire d’entreprise pour les agents IA](${SITE}memoire-entreprise.html)
 - [Agents de code IA dans une équipe de développement](${SITE}equipes-tech.html)
-- [CTO à temps partagé, Aix-Marseille](${SITE}dirigeants.html)
+- [CTO à temps partagé, à distance](${SITE}dirigeants.html)
 - [CV as PDF, English](${SITE}swann-le-vigouroux-en.pdf)
 - [CV en PDF, français](${SITE}swann-le-vigouroux.pdf)
 
