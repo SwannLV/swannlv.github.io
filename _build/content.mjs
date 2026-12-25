@@ -43,14 +43,14 @@ const recoItem = (q, name, role, lang) => `<figure><blockquote${lang ? ` lang="$
 export const home = {
   fr: {
     title: 'Swann Le Vigouroux, ex-CTO freelance',
-    description: 'Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe. 17 ans de tech. Je peux vous aider.',
+    description: 'Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe. 17 ans de tech. J’aide les entreprises.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
     <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>.</p>
-    <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
+    <p>J’aide les entreprises, qu’elles aient une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">17 ans de tech. Je travaille 100 % à distance, en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">Mon profil LinkedIn</a></p>
   </div>
@@ -79,14 +79,14 @@ export const home = {
   },
   en: {
     title: 'Swann Le Vigouroux, freelance ex-CTO',
-    description: 'Former CTO, tech lead. I like building things, and I automate with AI agents, as a team. 17 years in tech. I can help.',
+    description: 'Former CTO, tech lead. I like building things, and I automate with AI agents, as a team. 17 years in tech. I help companies.',
     body: root => `
 <section class="intro">
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
     <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>.</p>
-    <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
+    <p>I help companies, whether they have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">17 years in tech. I work fully remotely, in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">My LinkedIn profile</a></p>
   </div>

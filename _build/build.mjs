@@ -137,7 +137,7 @@ ${urls.flatMap(u => ['', 'en/'].map(l => `  <url><loc>${SITE}${l}${u}</loc><last
 `);
 writeFileSync(join(ROOT, 'llms.txt'), `# Swann Le Vigouroux
 
-> Freelance ex-CTO and tech lead, based in France, working in French and English. Likes building things, and automates with AI agents, as a team. 17 years in tech. In 2026, on four projects, designers and product people build alongside the developers, with a shared project memory read by the team and by its AI agents. Can help companies with a development team, and companies with no CTO at all.
+> Freelance ex-CTO and tech lead, based in France, working in French and English. Likes building things, and automates with AI agents, as a team. 17 years in tech. In 2026, on four projects, designers and product people build alongside the developers, with a shared project memory read by the team and by its AI agents. Helps companies with a development team, and companies with no CTO at all.
 
 ## Contact
 
