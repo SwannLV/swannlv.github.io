@@ -49,7 +49,7 @@ export const home = {
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
-    <p class="spec">J’ai un faible pour la <a href="${root}memoire-entreprise.html">mémoire d’entreprise</a>.</p>
+    <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>.</p>
     <p>Je peux vous aider, que vous ayez une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">17 ans de tech. Je travaille 100 % à distance, où que vous soyez, en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
@@ -85,7 +85,7 @@ export const home = {
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
-    <p class="spec">I have a soft spot for <a href="${root}en/memoire-entreprise.html">company memory</a>.</p>
+    <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>.</p>
     <p>I can help, whether you have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">17 years in tech. I work fully remotely, wherever you are, in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a></p>
@@ -147,6 +147,13 @@ ${job('10/2009 - 07/2012', 'Anyware Video, software engineer', 'Television, Mars
 ${recos.map(([n, r, q]) => recoItem(q, n, r)).join('\n')}
 </div>` });
 
+// Le CV sépare la mémoire de projet et le second brain, que l'accueil résume en une ligne.
+const remplace = (texte, avant, apres) => { if (!texte.includes(avant)) throw new Error('Texte du CV introuvable : ' + avant); return texte.replace(avant, () => apres); };
+const cv_exp_fr = root => remplace(parts_fr(root).exp, '<li>Une mémoire de projet, des agents IA et des workflows partagent la connaissance et la qualité du code. Les quatre mémoires sont reliées entre elles.</li></ul></div></li>', `<li>Des agents IA et des workflows partagent la connaissance et la qualité du code.</li></ul></div></li>
+${job('2026', 'Mémoire de projet et second brain', 'Pro et perso', ['Pro : une mémoire par projet, un second brain partagé par l’équipe et lu par ses agents IA. Les quatre sont reliées entre elles.', 'Perso : mon propre second brain depuis début 2026.', 'Plusieurs personnes aidées à s’y mettre, pour elles-mêmes ou avec leur équipe.'])}`);
+const cv_exp_en = root => remplace(parts_en(root).exp, '<li>Project memory, AI agents and workflows share knowledge and code quality across the team. The four memories are linked together.</li></ul></div></li>', `<li>AI agents and workflows share knowledge and code quality across the team.</li></ul></div></li>
+${job('2026', 'Project memory and second brain', 'Work and personal', ['Work: one memory per project, a second brain shared by the team and read by its AI agents. The four are linked together.', 'Personal: my own second brain since early 2026.', 'Helped several people get started, for themselves or with their team.'])}`);
+
 export const cv = {
   fr: {
     title: 'CV de Swann Le Vigouroux, ex-CTO',
@@ -156,7 +163,7 @@ export const cv = {
 <p class="lede">Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe. 17 ans de tech. 100 % à distance. Français et anglais professionnel (3 ans à Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux.pdf">Télécharger en PDF</a></p>
 <h2>Expérience</h2>
-${parts_fr(root).exp}
+${cv_exp_fr(root)}
 <h2>Outils</h2>
 <p>IA agentique : Claude Code, orchestration multi-agents, spec-driven development, context engineering, MCP, mémoire d’entreprise, pipelines RAG, LLM en production, automatisation de workflows métier.</p><p>Développement : TypeScript, React, Vue.js, Flutter et Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
 <h2>Formation</h2>
@@ -174,7 +181,7 @@ ${parts_fr(root).recos}
 <p class="lede">Former CTO, tech lead. I like building things, and I automate with AI agents, as a team. 17 years in tech. Fully remote. English and French, both professional (3 years in Toronto).</p>
 <p class="contact"><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> <a href="https://www.linkedin.com/in/swannlv">linkedin.com/in/swannlv</a> <a href="https://swannlv.github.io/en/">swannlv.github.io</a> <a class="screen" href="${root}swann-le-vigouroux-en.pdf">Download as PDF</a></p>
 <h2>Experience</h2>
-${parts_en(root).exp}
+${cv_exp_en(root)}
 <h2>Tools</h2>
 <p>Agentic AI: Claude Code, multi-agent orchestration, spec-driven development, context engineering, MCP, company memory, RAG pipelines, LLMs in production, business workflow automation.</p><p>Development: TypeScript, React, Vue.js, Flutter and Dart, Node.js, GraphQL, PostgreSQL, AWS serverless, Terraform, Azure, Docker.</p>
 <h2>Education</h2>
