@@ -203,7 +203,7 @@ export const memory = {
     description: 'Une base de connaissances par projet, lue par l’équipe et par ses agents IA : ce que j’y mets, comment je la range, par où commencer.',
     body: root => `
 <h1>La mémoire d’entreprise, pour une équipe et ses agents IA</h1>
-<p>Une mémoire de projet, c’est un second cerveau partagé par une équipe autour d’un projet, lu aussi par ses agents IA. Reliées entre elles, ces mémoires forment un début de mémoire d’entreprise. J’ai commencé la première en février 2026, et j’en ai une sur chacun de mes projets.</p>
+<p>Une mémoire de projet, c’est un second cerveau partagé par une équipe autour d’un projet, lu aussi par ses agents IA. Reliées entre elles, ces mémoires sont des morceaux de mémoire d’entreprise. J’ai commencé la première en février 2026, et j’en ai une sur chacun de mes projets.</p>
 <h2>Ce qu’il y a dedans</h2>
 <p>Des fichiers texte et des pages HTML, dans un dépôt git. Je veux voir tout ce que l’IA garde en mémoire, sans fichier caché.</p>
 <p>J’y mets ce que j’entends en réunion et ce qui passe sur Slack, dès que ça concerne le projet. Quand un client pose une question, je n’ai pas à tout réexpliquer à l’IA.</p>
@@ -224,7 +224,7 @@ ${mail}`,
     description: 'One knowledge base per project, read by the team and by its AI agents: what I put in it, how I keep it tidy, where to start.',
     body: root => `
 <h1>Company memory, for a team and its AI agents</h1>
-<p>A project memory is a second brain shared by a team around one project, and read by its AI agents too. Linked together, these memories are the start of a company memory. I started the first one in February 2026, and I have one on each of my projects.</p>
+<p>A project memory is a second brain shared by a team around one project, and read by its AI agents too. Linked together, these memories are pieces of a company memory. I started the first one in February 2026, and I have one on each of my projects.</p>
 <h2>What goes in it</h2>
 <p>Text files and HTML pages, in a git repository. I want to see everything the AI keeps in memory, with no hidden files.</p>
 <p>I put in what I hear in meetings and what goes through Slack, as soon as it concerns the project. When a client asks a question, I don’t have to explain everything to the AI again.</p>
