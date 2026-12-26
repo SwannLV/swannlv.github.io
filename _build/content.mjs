@@ -49,7 +49,7 @@ export const home = {
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
-    <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>. J’y emmène les gens un par un.</p>
+    <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>. J’emmène les gens en partant de leurs besoins.</p>
     <p><strong>J’ai dirigé jusqu’à 12 personnes</strong>, développeurs et data, comme engineering manager puis CTO.<br><span class="proof">« J’ai rarement, voire jamais, travaillé avec un manager et CTO aussi attentif, bienveillant et profondément humain. » Jérémy Levy, Tech Lead @ Comet</span></p>
     <p>J’aide les entreprises, qu’elles aient une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">17 ans de tech. Je travaille 100 % à distance, en français comme en anglais, après 3 ans à Toronto.</p>
@@ -86,7 +86,7 @@ export const home = {
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
-    <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>. I bring people along one by one.</p>
+    <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>. I bring people along, starting from what they need.</p>
     <p><strong>I have led up to 12 people</strong>, developers and data, as engineering manager then CTO.<br><span class="proof">“I have rarely, if ever, worked with a manager and CTO who is so attentive, caring, and deeply human.” Jérémy Levy, Tech Lead @ Comet</span></p>
     <p>I help companies, whether they have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">17 years in tech. I work fully remotely, in English as easily as in French, after 3 years in Toronto.</p>
@@ -259,7 +259,7 @@ export const tech = {
 <p>Ils lisent la même base de connaissances que l’équipe. C’est ce que j’appelle la <a href="${root}memoire-entreprise.html">mémoire de projet</a>.</p>
 <h2>Avec une équipe</h2>
 <p>Sur mes projets de 2026, designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code. Les specs sont dans le dépôt de code, et tout le monde lit la même version.</p>
-<p>J’emmène les gens un par un, en partant de leurs besoins. Souvent, ils n’ont pas conscience de tout ce qu’on peut faire avec l’IA, et ils se mettent des limites qui n’existent plus. On commence par une mémoire qu’ils gèrent eux-mêmes, puis on tire le fil. Des personnes du produit sont passées comme ça de ChatGPT ou Claude à Claude Code.</p>
+<p>J’emmène les gens en partant de leurs besoins. Souvent, ils n’ont pas conscience de tout ce qu’on peut faire avec l’IA, et ils se mettent des limites qui n’existent plus. On commence par une mémoire qu’ils gèrent eux-mêmes, puis on tire le fil. Des personnes du produit sont passées comme ça de ChatGPT ou Claude à Claude Code.</p>
 <p>J’ai été engineering manager pendant trois ans, avec une équipe de 12 personnes au maximum, dont 4 en data.</p>
 ${mail}`,
   },
@@ -277,7 +277,7 @@ ${mail}`,
 <p>They read the same knowledge base as the team. That’s what I call <a href="${root}en/memoire-entreprise.html">project memory</a>.</p>
 <h2>With a team</h2>
 <p>On my 2026 projects, designers and product people make their own designs and prototypes, with the real design system in code. The specs live in the code repository, and everyone reads the same version.</p>
-<p>I bring people along one by one, starting from what they need. Often they don’t realise how much AI can do, and they set themselves limits that no longer exist. We start with a memory they manage themselves, then we pull the thread. That is how people in product roles moved from ChatGPT or Claude to Claude Code.</p>
+<p>I bring people along, starting from what they need. Often they don’t realise how much AI can do, and they set themselves limits that no longer exist. We start with a memory they manage themselves, then we pull the thread. That is how people in product roles moved from ChatGPT or Claude to Claude Code.</p>
 <p>I was an engineering manager for three years, with a team of up to 12 people, 4 of them in data.</p>
 <p>The video is in French.</p>
 ${mail}`,
