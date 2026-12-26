@@ -49,7 +49,7 @@ export const home = {
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
-    <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>.</p>
+    <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>. J’y emmène les gens un par un.</p>
     <p>J’aide les entreprises, qu’elles aient une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">17 ans de tech. Je travaille 100 % à distance, en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">Mon profil LinkedIn</a></p>
@@ -85,7 +85,7 @@ export const home = {
   <img src="${root}assets/swann.jpg" width="224" height="224" alt="Swann Le Vigouroux">
   <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
-    <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>.</p>
+    <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>. I bring people along one by one.</p>
     <p>I help companies, whether they have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">17 years in tech. I work fully remotely, in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">My LinkedIn profile</a></p>
@@ -257,6 +257,7 @@ export const tech = {
 <p>Ils lisent la même base de connaissances que l’équipe. C’est ce que j’appelle la <a href="${root}memoire-entreprise.html">mémoire de projet</a>.</p>
 <h2>Avec une équipe</h2>
 <p>Sur mes projets de 2026, designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code. Les specs sont dans le dépôt de code, et tout le monde lit la même version.</p>
+<p>J’emmène les gens un par un. Ces derniers mois, plusieurs personnes ont monté leur propre second cerveau, pour elles-mêmes ou avec leur équipe.</p>
 <p>J’ai été engineering manager pendant trois ans, avec une équipe passée de 8 à 15 ingénieurs.</p>
 ${mail}`,
   },
@@ -274,6 +275,7 @@ ${mail}`,
 <p>They read the same knowledge base as the team. That’s what I call <a href="${root}en/memoire-entreprise.html">project memory</a>.</p>
 <h2>With a team</h2>
 <p>On my 2026 projects, designers and product people make their own designs and prototypes, with the real design system in code. The specs live in the code repository, and everyone reads the same version.</p>
+<p>I bring people along one by one. In recent months, several people have set up their own second brain, for themselves or with their team.</p>
 <p>I was an engineering manager for three years, with a team that grew from 8 to 15 engineers.</p>
 <p>The video is in French.</p>
 ${mail}`,
