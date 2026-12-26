@@ -121,7 +121,7 @@ const job = (when, title, where, items, id) => `<li${id ? ` id="${id}"` : ''}><s
 
 const parts_fr = root => ({ exp: `<ol class="path">
 ${job('Depuis 01/2026', 'Freelance, lead technique', 'Deux grandes entreprises, dont un groupe international', ['Lead technique d’une plateforme internationale, déjà en production.', 'App mobile, web et architecture, écrites avec 9 agents IA.'])}
-${job('2026', 'Des équipes où tout le monde construit', 'Dans tous mes projets de 2026, du grand groupe à la petite structure', ['Quatre projets, une quinzaine de personnes impliquées.', 'Designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code.', 'Spec-driven development : les specs sont dans le dépôt de code, et tout le monde lit la même version.', 'Une mémoire de projet, des agents IA et des workflows partagent la connaissance et la qualité du code. Les quatre mémoires sont reliées entre elles.'], 'memoire')}
+${job('2026', 'Des équipes où tout le monde construit', 'Dans tous mes projets de 2026, du grand groupe à la petite structure', ['Quatre projets, une quinzaine de personnes impliquées.', 'Designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code.', 'Spec-driven development : les specs sont dans le dépôt de code, et tout le monde lit la même version.', 'Software factory : une mémoire de projet, des agents IA spécialisés et des workflows partagent la connaissance et la qualité du code. Les quatre mémoires sont reliées entre elles.'], 'memoire')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Jusqu’à 12 personnes, dont 4 en data, organisées en équipes produit.', 'Une quinzaine de recrutements chez Comet, tech et produit, négociation comprise.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
 ${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
@@ -136,7 +136,7 @@ ${recos.map(([n, r], i) => recoItem(recosFr[i], n, r)).join('\n')}
 <p class="small">Traduit de l’anglais. <a href="${root}en/index.html#recommendations">Lire les textes affichés en anglais</a></p>` });
 const parts_en = root => ({ exp: `<ol class="path">
 ${job('Since 01/2026', 'Freelance, tech lead', 'Two large companies, one of them an international group', ['Tech lead of an international platform, already in production.', 'Mobile app, web app and architecture, written with 9 AI agents.'])}
-${job('2026', 'Teams where everyone builds', 'In all my 2026 projects, from large groups to small organisations', ['Four projects, about fifteen people involved.', 'Designers and product people make their own designs and prototypes, with the real design system in code.', 'Spec-driven development: the specs live in the code repository, and everyone reads the same version.', 'Project memory, AI agents and workflows share knowledge and code quality across the team. The four memories are linked together.'], 'memory')}
+${job('2026', 'Teams where everyone builds', 'In all my 2026 projects, from large groups to small organisations', ['Four projects, about fifteen people involved.', 'Designers and product people make their own designs and prototypes, with the real design system in code.', 'Spec-driven development: the specs live in the code repository, and everyone reads the same version.', 'Software factory: project memory, specialised AI agents and workflows share knowledge and code quality across the team. The four memories are linked together.'], 'memory')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
 ${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Up to 12 people, 4 of them in data, organised in product squads.', 'About fifteen hires at Comet, tech and product, including negotiation.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
 ${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
@@ -151,9 +151,9 @@ ${recos.map(([n, r, q]) => recoItem(q, n, r)).join('\n')}
 
 // Le CV sépare la mémoire de projet et le second brain, que l'accueil résume en une ligne.
 const remplace = (texte, avant, apres) => { if (!texte.includes(avant)) throw new Error('Texte du CV introuvable : ' + avant); return texte.replace(avant, () => apres); };
-const cv_exp_fr = root => remplace(parts_fr(root).exp, '<li>Une mémoire de projet, des agents IA et des workflows partagent la connaissance et la qualité du code. Les quatre mémoires sont reliées entre elles.</li></ul></div></li>', `<li>Des agents IA et des workflows partagent la connaissance et la qualité du code.</li></ul></div></li>
+const cv_exp_fr = root => remplace(parts_fr(root).exp, '<li>Software factory : une mémoire de projet, des agents IA spécialisés et des workflows partagent la connaissance et la qualité du code. Les quatre mémoires sont reliées entre elles.</li></ul></div></li>', `<li>Software factory : des agents IA spécialisés et des workflows partagent la connaissance et la qualité du code.</li></ul></div></li>
 ${job('2026', 'Mémoire de projet et second brain', 'Pro et perso', ['Pro : une mémoire par projet, un second brain partagé par l’équipe et lu par ses agents IA. Les quatre sont reliées entre elles.', 'Perso : mon propre second brain depuis début 2026.', 'Plusieurs personnes aidées à s’y mettre, pour elles-mêmes ou avec leur équipe.'])}`);
-const cv_exp_en = root => remplace(parts_en(root).exp, '<li>Project memory, AI agents and workflows share knowledge and code quality across the team. The four memories are linked together.</li></ul></div></li>', `<li>AI agents and workflows share knowledge and code quality across the team.</li></ul></div></li>
+const cv_exp_en = root => remplace(parts_en(root).exp, '<li>Software factory: project memory, specialised AI agents and workflows share knowledge and code quality across the team. The four memories are linked together.</li></ul></div></li>', `<li>Software factory: specialised AI agents and workflows share knowledge and code quality across the team.</li></ul></div></li>
 ${job('2026', 'Project memory and second brain', 'Work and personal', ['Work: one memory per project, a second brain shared by the team and read by its AI agents. The four are linked together.', 'Personal: my own second brain since early 2026.', 'Helped several people get started, for themselves or with their team.'])}`);
 
 export const cv = {
@@ -254,12 +254,12 @@ export const tech = {
 <h2>Comment j’y suis venu</h2>
 <p>En 2025 j’étais CTO de Comet. En 2026 je suis revenu au développement, ${at(316, 'sur un projet qui partait de zéro')}, pour voir jusqu’où on peut aller avec l’IA. J’ai écrit avec des agents l’app mobile, le web et l’architecture.</p>
 <h2>Qui fait quoi</h2>
-<p>L’agent qui écrit le code n’est pas celui qui le relit. Un autre s’occupe de l’architecture, et il y en a un dont le travail est de casser ce que les autres ont fait. Je suis responsable du résultat, donc je demande à l’IA de ${at(703, 'm’expliquer comment elle y arrive')}.</p>
+<p>L’agent qui écrit le code n’est pas celui qui le relit. Un autre s’occupe de l’architecture, et il y en a un dont le travail est de casser ce que les autres ont fait. Avec les specs et la mémoire de projet, ça forme une software factory. Je suis responsable du résultat, donc je demande à l’IA de ${at(703, 'm’expliquer comment elle y arrive')}.</p>
 <h2>Ce que les agents savent du projet</h2>
 <p>Ils lisent la même base de connaissances que l’équipe. C’est ce que j’appelle la <a href="${root}memoire-entreprise.html">mémoire de projet</a>.</p>
 <h2>Avec une équipe</h2>
 <p>Sur mes projets de 2026, designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code. Les specs sont dans le dépôt de code, et tout le monde lit la même version.</p>
-<p>J’emmène les gens un par un. Ces derniers mois, plusieurs personnes ont monté leur propre second cerveau, pour elles-mêmes ou avec leur équipe.</p>
+<p>J’emmène les gens un par un, en partant de leurs besoins. Souvent, ils n’ont pas conscience de tout ce qu’on peut faire avec l’IA, et ils se mettent des limites qui n’existent plus. On commence par une mémoire qu’ils gèrent eux-mêmes, puis on tire le fil. Des personnes du produit sont passées comme ça de ChatGPT ou Claude à Claude Code.</p>
 <p>J’ai été engineering manager pendant trois ans, avec une équipe de 12 personnes au maximum, dont 4 en data.</p>
 ${mail}`,
   },
@@ -272,12 +272,12 @@ ${mail}`,
 <h2>How I got there</h2>
 <p>In 2025 I was CTO of Comet. In 2026 I went back to development, ${at(316, 'on a project starting from scratch', 'en')}, to see how far AI could go. I wrote the mobile app, the web app and the architecture with agents.</p>
 <h2>Who does what</h2>
-<p>The agent that writes the code is not the one that reviews it. Another looks after the architecture, and one has the job of breaking what the others made. I’m responsible for the result, so I ask the AI to ${at(703, 'explain how it got there', 'en')}.</p>
+<p>The agent that writes the code is not the one that reviews it. Another looks after the architecture, and one has the job of breaking what the others made. Together with the specs and the project memory, that makes a software factory. I’m responsible for the result, so I ask the AI to ${at(703, 'explain how it got there', 'en')}.</p>
 <h2>What the agents know about the project</h2>
 <p>They read the same knowledge base as the team. That’s what I call <a href="${root}en/memoire-entreprise.html">project memory</a>.</p>
 <h2>With a team</h2>
 <p>On my 2026 projects, designers and product people make their own designs and prototypes, with the real design system in code. The specs live in the code repository, and everyone reads the same version.</p>
-<p>I bring people along one by one. In recent months, several people have set up their own second brain, for themselves or with their team.</p>
+<p>I bring people along one by one, starting from what they need. Often they don’t realise how much AI can do, and they set themselves limits that no longer exist. We start with a memory they manage themselves, then we pull the thread. That is how people in product roles moved from ChatGPT or Claude to Claude Code.</p>
 <p>I was an engineering manager for three years, with a team of up to 12 people, 4 of them in data.</p>
 <p>The video is in French.</p>
 ${mail}`,
