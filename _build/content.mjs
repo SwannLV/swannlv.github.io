@@ -50,6 +50,7 @@ export const home = {
   <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
     <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>. J’y emmène les gens un par un.</p>
+    <p><strong>J’ai dirigé jusqu’à 15 ingénieurs</strong>, comme engineering manager puis CTO.<br><span class="proof">« J’ai rarement, voire jamais, travaillé avec un manager et CTO aussi attentif, bienveillant et profondément humain. » Jérémy Levy, Tech Lead @ Comet</span></p>
     <p>J’aide les entreprises, qu’elles aient une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">17 ans de tech. Je travaille 100 % à distance, en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">Mon profil LinkedIn</a></p>
@@ -86,6 +87,7 @@ export const home = {
   <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
     <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>. I bring people along one by one.</p>
+    <p><strong>I have led up to 15 engineers</strong>, as engineering manager then CTO.<br><span class="proof">“I have rarely, if ever, worked with a manager and CTO who is so attentive, caring, and deeply human.” Jérémy Levy, Tech Lead @ Comet</span></p>
     <p>I help companies, whether they have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">17 years in tech. I work fully remotely, in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">My LinkedIn profile</a></p>
