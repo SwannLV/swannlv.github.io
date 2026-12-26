@@ -50,7 +50,7 @@ export const home = {
   <h1>Ex-CTO, tech lead. J’aime construire, et j’automatise avec des agents IA, en équipe.</h1>
   <div class="prose">
     <p class="spec">En 2026, sur quatre projets, <a href="${root}memoire-entreprise.html">designers et produit construisent avec les développeurs</a>. J’y emmène les gens un par un.</p>
-    <p><strong>J’ai dirigé jusqu’à 15 ingénieurs</strong>, comme engineering manager puis CTO.<br><span class="proof">« J’ai rarement, voire jamais, travaillé avec un manager et CTO aussi attentif, bienveillant et profondément humain. » Jérémy Levy, Tech Lead @ Comet</span></p>
+    <p><strong>J’ai dirigé jusqu’à 12 personnes</strong>, développeurs et data, comme engineering manager puis CTO.<br><span class="proof">« J’ai rarement, voire jamais, travaillé avec un manager et CTO aussi attentif, bienveillant et profondément humain. » Jérémy Levy, Tech Lead @ Comet</span></p>
     <p>J’aide les entreprises, qu’elles aient une <a href="${root}equipes-tech.html">équipe de développement</a> ou <a href="${root}dirigeants.html">pas de CTO du tout</a>.</p>
     <p class="lang">17 ans de tech. Je travaille 100 % à distance, en français comme en anglais, après 3 ans à Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">Mon profil LinkedIn</a></p>
@@ -87,7 +87,7 @@ export const home = {
   <h1>Former CTO, tech lead. I like building things, and I automate with AI agents, as a team.</h1>
   <div class="prose">
     <p class="spec">In 2026, on four projects, <a href="${root}en/memoire-entreprise.html">designers and product people build alongside the developers</a>. I bring people along one by one.</p>
-    <p><strong>I have led up to 15 engineers</strong>, as engineering manager then CTO.<br><span class="proof">“I have rarely, if ever, worked with a manager and CTO who is so attentive, caring, and deeply human.” Jérémy Levy, Tech Lead @ Comet</span></p>
+    <p><strong>I have led up to 12 people</strong>, developers and data, as engineering manager then CTO.<br><span class="proof">“I have rarely, if ever, worked with a manager and CTO who is so attentive, caring, and deeply human.” Jérémy Levy, Tech Lead @ Comet</span></p>
     <p>I help companies, whether they have a <a href="${root}en/equipes-tech.html">development team</a> or <a href="${root}en/dirigeants.html">no CTO at all</a>.</p>
     <p class="lang">17 years in tech. I work fully remotely, in English as easily as in French, after 3 years in Toronto.</p>
     <p><a href="mailto:swann.lvgx@gmail.com">swann.lvgx@gmail.com</a> · <a href="https://www.linkedin.com/in/swannlv">My LinkedIn profile</a></p>
@@ -123,7 +123,7 @@ const parts_fr = root => ({ exp: `<ol class="path">
 ${job('Depuis 01/2026', 'Freelance, lead technique', 'Deux grandes entreprises, dont un groupe international', ['Lead technique d’une plateforme internationale, déjà en production.', 'App mobile, web et architecture, écrites avec 9 agents IA.'])}
 ${job('2026', 'Des équipes où tout le monde construit', 'Dans tous mes projets de 2026, du grand groupe à la petite structure', ['Quatre projets, une quinzaine de personnes impliquées.', 'Designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code.', 'Spec-driven development : les specs sont dans le dépôt de code, et tout le monde lit la même version.', 'Une mémoire de projet, des agents IA et des workflows partagent la connaissance et la qualité du code. Les quatre mémoires sont reliées entre elles.'], 'memoire')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Plateforme de mise en relation de freelances, Paris et à distance', ['Direction de 9 ingénieurs : 7 développeurs, 1 data engineer, 1 QA.', 'Moteur de matching avec IA générative : portfolio construit en 12 minutes au lieu de 78, candidats trouvés en 5 minutes au lieu d’une heure.', 'Passage des fonctions courantes de l’ancien système à des outils SaaS.', 'Évaluation de sécurité CyberVadis pour les clients grands comptes.'])}
-${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Équipe passée de 8 à 15 ingénieurs, répartis en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
+${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Jusqu’à 12 personnes, dont 4 en data, organisées en équipes produit.', 'Du composant React à l’architecture serverless AWS.', 'Synchronisation entre Notion et GitLab, pour que l’équipe produit avance sans attendre les développeurs.'])}
 ${job('11/2018 - 02/2022', 'Comet, développeur puis team lead', '', ['Équipe de 5 ingénieurs.', 'Refonte complète de la plateforme en TypeScript, Node.js, React et AWS serverless.'])}
 ${job('02/2016 - 10/2018', 'CMA CGM, lead développeur', 'Transport maritime, Marseille', ['Projet BOSS : lead de 5 développeurs, arrivée de Vue.js et de Git.', 'Plateforme mondiale de réservation.', 'Moteur C++ de calcul des routes maritimes.'])}
 ${job('06/2015 - 07/2016', 'Freelance, développeur web', 'Entre Toronto et la France', ['Application mobile de courses avec calcul de parcours en magasin.', 'Réseau social pour sportifs.'])}
@@ -138,7 +138,7 @@ const parts_en = root => ({ exp: `<ol class="path">
 ${job('Since 01/2026', 'Freelance, tech lead', 'Two large companies, one of them an international group', ['Tech lead of an international platform, already in production.', 'Mobile app, web app and architecture, written with 9 AI agents.'])}
 ${job('2026', 'Teams where everyone builds', 'In all my 2026 projects, from large groups to small organisations', ['Four projects, about fifteen people involved.', 'Designers and product people make their own designs and prototypes, with the real design system in code.', 'Spec-driven development: the specs live in the code repository, and everyone reads the same version.', 'Project memory, AI agents and workflows share knowledge and code quality across the team. The four memories are linked together.'], 'memory')}
 ${job('01/2025 - 12/2025', 'Comet, CTO', 'Freelancer marketplace, Paris and remote', ['Led 9 engineers: 7 developers, 1 data engineer, 1 QA.', 'Matching engine with generative AI: a portfolio built in 12 minutes instead of 78, candidates found in 5 minutes instead of an hour.', 'Moved common features from the legacy system to SaaS tools.', 'CyberVadis security assessment for enterprise clients.'])}
-${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Team grew from 8 to 15 engineers, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
+${job('02/2022 - 01/2025', 'Comet, engineering manager', '', ['Up to 12 people, 4 of them in data, organised in product squads.', 'From React components to AWS serverless architecture.', 'Two-way sync between Notion and GitLab, so the product team could move without waiting for developers.'])}
 ${job('11/2018 - 02/2022', 'Comet, developer then team lead', '', ['Team of 5 engineers.', 'Full rebuild of the platform with TypeScript, Node.js, React and AWS serverless.'])}
 ${job('02/2016 - 10/2018', 'CMA CGM, lead developer', 'Shipping, Marseille', ['Project BOSS: lead of 5 developers, introduced Vue.js and Git.', 'Global booking platform.', 'C++ engine that computes shipping routes.'])}
 ${job('06/2015 - 07/2016', 'Freelance web developer', 'Between Toronto and France', ['Mobile shopping app with in-store route finding.', 'Social network for athletes.'])}
@@ -260,7 +260,7 @@ export const tech = {
 <h2>Avec une équipe</h2>
 <p>Sur mes projets de 2026, designers et produit font eux-mêmes des designs et des prototypes, avec le vrai design system en code. Les specs sont dans le dépôt de code, et tout le monde lit la même version.</p>
 <p>J’emmène les gens un par un. Ces derniers mois, plusieurs personnes ont monté leur propre second cerveau, pour elles-mêmes ou avec leur équipe.</p>
-<p>J’ai été engineering manager pendant trois ans, avec une équipe passée de 8 à 15 ingénieurs.</p>
+<p>J’ai été engineering manager pendant trois ans, avec une équipe de 12 personnes au maximum, dont 4 en data.</p>
 ${mail}`,
   },
   en: {
@@ -278,7 +278,7 @@ ${mail}`,
 <h2>With a team</h2>
 <p>On my 2026 projects, designers and product people make their own designs and prototypes, with the real design system in code. The specs live in the code repository, and everyone reads the same version.</p>
 <p>I bring people along one by one. In recent months, several people have set up their own second brain, for themselves or with their team.</p>
-<p>I was an engineering manager for three years, with a team that grew from 8 to 15 engineers.</p>
+<p>I was an engineering manager for three years, with a team of up to 12 people, 4 of them in data.</p>
 <p>The video is in French.</p>
 ${mail}`,
   },
